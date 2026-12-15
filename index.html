@@ -80,19 +80,36 @@
 </div>
 
 <script>
-let events = [];
-let markers = {};
-
-async function loadData() {
-  try {
-    const res = await fetch('data.json');
-    events = await res.json();
-    render();
-  } catch (e) {
-    console.error('Failed to load data.json', e);
-    document.getElementById('list').innerHTML = '<div class="event-card">Could not load data. Check data.json</div>';
-  }
-}
+const events = [
+  { name: "Lincoln Depot Bar & Grill", city: "St. Cloud", type: "both", day: "Sunday", time: "1:00 PM", lat: 45.557, lng: -94.163, note: "Stearns • Meat + virtual racing" },
+  { name: "Blue Line Sports Bar", city: "St. Cloud", type: "meat", day: "Thursday", time: "6:00 PM", lat: 45.561, lng: -94.155, note: "Stearns County" },
+  { name: "Blue Line Sports Bar", city: "Sartell", type: "meat", day: "Thursday", time: "5:00 PM", lat: 45.622, lng: -94.206, note: "Stearns County" },
+  { name: "MTs on 8th", city: "St. Cloud", type: "meat", day: "Saturday", time: "2:00 PM", lat: 45.556, lng: -94.164, note: "Stearns • Sept–May" },
+  { name: "Stone Creek Golf Course & Bar", city: "Foley", type: "meat", day: "Wednesday", time: "6:00 PM", lat: 45.665, lng: -93.909, note: "Benton County" },
+  { name: "American Legion 621", city: "St. Augusta", type: "meat", day: "Wednesday & Sunday", time: "5:00 / 4:00 PM", lat: 45.458, lng: -94.198, note: "Stearns County" },
+  { name: "Bailey Rays Roadhouse", city: "Santiago", type: "meat", day: "Sunday", time: "3:00 PM", lat: 45.548, lng: -93.918, note: "Sherburne County" },
+  { name: "Sunken Ship Brewing", city: "Princeton", type: "meat", day: "Sunday", time: "2:00 PM", lat: 45.570, lng: -93.581, note: "Mille Lacs / Sherburne" },
+  { name: "Neighbors on the Rum", city: "Princeton", type: "meat", day: "Friday", time: "6:30 PM", lat: 45.569, lng: -93.583, note: "Mille Lacs area" },
+  { name: "American Legion 178", city: "Milaca", type: "meat", day: "Saturday", time: "5:30 PM", lat: 45.756, lng: -93.655, note: "Mille Lacs County" },
+  { name: "Bayview Bar & Grill", city: "Onamia", type: "meat", day: "Saturday", time: "6:00 PM", lat: 46.071, lng: -93.667, note: "Mille Lacs County" },
+  { name: "American Legion 112", city: "Elk River", type: "meat", day: "Friday & Sunday", time: "5:00 / 3:00 PM", lat: 45.304, lng: -93.567, note: "Sherburne County" },
+  { name: "Third Rail Bar & Grill", city: "Big Lake", type: "meat", day: "Tue / Fri / Sun", time: "6:00 PM", lat: 45.332, lng: -93.746, note: "Sherburne County" },
+  { name: "Trails Sports Bar & Grill", city: "Big Lake", type: "meat", day: "Wednesday & Saturday", time: "5:30 / 2:00 PM", lat: 45.334, lng: -93.745, note: "Sherburne County" },
+  { name: "Thirsty Bison", city: "Big Lake", type: "meat", day: "Wednesday & Saturday", time: "5:30 / 11:30 AM", lat: 45.331, lng: -93.747, note: "Sherburne County" },
+  { name: "The Buff", city: "Big Lake", type: "meat", day: "Wednesday", time: "5:30 PM", lat: 45.333, lng: -93.746, note: "Sherburne County" },
+  { name: "VFW 8731", city: "Monticello", type: "meat", day: "Saturday & Sunday", time: "3:00 PM", lat: 45.305, lng: -93.794, note: "Wright County" },
+  { name: "American Legion 560", city: "Zimmerman", type: "meat", day: "Friday", time: "6:00 PM", lat: 45.443, lng: -93.590, note: "Sherburne • Fall–Spring" },
+  { name: "Thirsty Buffalo Saloon", city: "Buffalo", type: "meat", day: "Thursday & Sunday", time: "5:30 / 4:00 PM", lat: 45.172, lng: -93.875, note: "Wright County" },
+  { name: "American Legion 85", city: "North Branch", type: "meat", day: "Monday & Thursday", time: "4:45 PM", lat: 45.511, lng: -92.980, note: "Chisago / near Isanti" },
+  { name: "VFW 2735", city: "Isanti", type: "meat", day: "Mon / Wed / Fri", time: "5:30 PM", lat: 45.491, lng: -93.247, note: "Isanti County" },
+  { name: "Riverside Pub", city: "Aitkin", type: "meat", day: "Thursday", time: "5:30 PM", lat: 46.533, lng: -93.709, note: "Aitkin County" },
+  { name: "Green Lantern", city: "Brainerd", type: "meat", day: "Thursday", time: "6:00 PM", lat: 46.358, lng: -94.201, note: "Crow Wing County" },
+  { name: "The Woods", city: "Brainerd", type: "meat", day: "Thursday & Saturday", time: "6:00 / 5:00 PM", lat: 46.355, lng: -94.198, note: "Crow Wing County" },
+  { name: "American Legion 49", city: "Pequot Lakes", type: "meat", day: "Tuesday", time: "5:30 PM", lat: 46.603, lng: -94.311, note: "Crow Wing County" },
+  { name: "Main Gate Bar & Grill", city: "Little Falls", type: "meat", day: "Monday", time: "6:00 PM", lat: 45.976, lng: -94.362, note: "Morrison County" },
+  { name: "Jumpin' Jacks", city: "North Branch", type: "both", day: "Friday", time: "6:00 PM", lat: 45.510, lng: -92.979, note: "Meat + horse racing" },
+  { name: "152 Club", city: "Albertville", type: "meat", day: "Saturday", time: "5:00 PM", lat: 45.238, lng: -93.654, note: "Wright County • Fall–Spring" }
+];
 
 const map = L.map('map').setView([45.65, -94.0], 9);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -203,8 +220,8 @@ document.getElementById('dateEnd').addEventListener('change', render);
 map.on('moveend', render);
 map.on('zoomend', render);
 
-// Load data then render
-loadData();
+// Initial render
+render();
 
 // Fix map size on resize / orientation change (especially mobile)
 window.addEventListener('resize', () => {
