@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Lincoln Depot Bar & Grill",
+    "city": "St. Cloud",
+    "type": "both",
+    "day": "Sunday",
+    "time": "1:00 PM",
+    "lat": 45.557,
+    "lng": -94.163,
+    "note": "Initial data – will be updated by scraper"
+  },
+  {
+    "name": "Stone Creek Golf Course & Bar",
+    "city": "Foley",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 45.665,
+    "lng": -93.909,
+    "note": "Initial data"
+  },
+  {
+    "name": "Bailey Rays Roadhouse",
+    "city": "Santiago",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.548,
+    "lng": -93.918,
+    "note": "Initial data"
+  },
+  {
+    "name": "Sunken Ship Brewing",
+    "city": "Princeton",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.57,
+    "lng": -93.581,
+    "note": "Initial data"
+  },
+  {
+    "name": "Blue Line Sports Bar",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 45.561,
+    "lng": -94.155,
+    "note": "Initial data"
+  }
+]
