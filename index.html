@@ -27,6 +27,8 @@ header .tag { color: #aaa; font-size: 0.75rem; }
 .badge { display: inline-block; background: #333; color: #ccc; font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px; margin-right: 0.3rem; }
 .badge.horse { background: #3a2a1a; color: #e8c070; }
 .note { padding: 0.6rem 1rem; font-size: 0.75rem; color: #666; border-top: 1px solid #333; }
+.leaflet-popup-content-wrapper { background: #fff; color: #111; border-radius: 8px; }
+.leaflet-popup-tip { background: #fff; }
 @media (max-width: 768px) {
   #app { flex-direction: column; height: calc(100vh - 48px); }
   #sidebar { width: 100%; height: 45%; border-right: none; border-bottom: 1px solid #333; }
@@ -79,11 +81,9 @@ async function loadData() {
     const res = await fetch('data.json');
     events = await res.json();
     render();
-    if (events.length > 0) {
+    if (events.length > 0 && Object.keys(markers).length > 0) {
       const group = L.featureGroup(Object.values(markers));
-      if (Object.keys(markers).length > 0) {
-        map.fitBounds(group.getBounds().pad(0.1));
-      }
+      map.fitBounds(group.getBounds().pad(0.15));
     }
   } catch (e) {
     console.error('Failed to load data.json', e);
@@ -161,7 +161,14 @@ function render() {
     document.getElementById('list').appendChild(card);
 
     const marker = L.marker([ev.lat, ev.lng]).addTo(map)
-      .bindPopup(`<b>\( {ev.name}</b><br> \){ev.city}<br>${ev.day} \( {ev.time}<br><i> \){ev.note}</i>`);
+      .bindPopup(`
+        <div style="color:#111; font-size:14px; min-width:160px;">
+          <b>${ev.name}</b><br>
+          ${ev.city}<br>
+          <b>${ev.day} ${ev.time}</b><br>
+          <span style="color:#555; font-size:12px;">${ev.note || ''}</span>
+        </div>
+      `, { maxWidth: 250 });
     markers[i] = marker;
   });
 }
