@@ -10,6 +10,16 @@
     "note": "mnbarbingo.com \u2022 Updated 2026-12-15"
   },
   {
+    "name": "Hilltop",
+    "city": "Duelm",
+    "type": "meat",
+    "day": "Saturday & Sunday",
+    "time": "1PM",
+    "lat": 45.568,
+    "lng": -93.939,
+    "note": "Toads meat served weather you want it or not!"
+  },
+  {
     "name": "Broadway Pizza Eagle's Nest",
     "city": "Robbinsdale",
     "type": "meat",
