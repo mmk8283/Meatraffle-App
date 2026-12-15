@@ -1,0 +1,65 @@
+name: Suggest a Meat Raffle
+description: Add a meat raffle or horse racing event that isn't listed yet
+title: "[Raffle Suggestion] "
+labels: ["suggestion", "data"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Bar / Venue Name
+      description: Full name of the bar, Legion, VFW, etc.
+      placeholder: "Jack & Jim's"
+    validations:
+      required: true
+
+  - type: input
+    id: city
+    attributes:
+      label: City
+      description: City and state if helpful
+      placeholder: "Princeton, MN"
+    validations:
+      required: true
+
+  - type: input
+    id: day
+    attributes:
+      label: Day(s)
+      description: Which day(s) of the week?
+      placeholder: "Sunday"
+    validations:
+      required: true
+
+  - type: input
+    id: time
+    attributes:
+      label: Time
+      description: Start time
+      placeholder: "2:00 PM"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Meat Raffle
+        - Horse / Virtual Racing
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes
+      description: Address, Facebook link, how often, any other details
+      placeholder: "Every Sunday, starts at 2pm. Meat from local butcher..."
+
+  - type: input
+    id: source
+    attributes:
+      label: How do you know?
+      description: Optional — Facebook post, website, you go there, etc.
+      placeholder: "Facebook page / I go every week"
