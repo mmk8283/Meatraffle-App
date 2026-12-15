@@ -548,5 +548,15 @@
     "lat": 45.443,
     "lng": -93.59,
     "note": "mnbarbingo.com \u2022 Updated 2026-12-15"
+  },
+  {
+    "name": "Hilltop",
+    "city": "Duelm",
+    "type": "meat",
+    "day": "Saturday & Sunday",
+    "time": "1:30PM",
+    "lat": 45.568,
+    "lng": -93.939,
+    "note": "Toads meat served up on a daily basis"
   }
 ]
