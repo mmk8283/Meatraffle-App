@@ -102,8 +102,6 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap'
 }).addTo(map);
 
-let markers = {};
-
 function haversine(lat1, lon1, lat2, lon2) {
   const R = 3958.8; // miles
   const dLat = (lat2 - lat1) * Math.PI / 180;
