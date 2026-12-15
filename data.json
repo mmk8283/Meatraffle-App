@@ -1,242 +1,32 @@
 [
   {
+    "name": "Lincoln Depot Bar & Grill",
+    "city": "St. Cloud",
+    "type": "both",
+    "day": "Sunday",
+    "time": "1:00 PM",
+    "lat": 45.557,
+    "lng": -94.163,
+    "note": "Fallback data"
+  },
+  {
     "name": "Stone Creek Golf Course & Bar",
-    "city": "FoleyClick for More Bingo Details",
+    "city": "Foley",
     "type": "meat",
     "day": "Wednesday",
-    "time": "6PM",
+    "time": "6:00 PM",
     "lat": 45.665,
     "lng": -93.909,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
+    "note": "Fallback data"
   },
   {
     "name": "Bailey Rays Roadhouse",
     "city": "Santiago",
     "type": "meat",
     "day": "Sunday",
-    "time": "3PM",
+    "time": "3:00 PM",
     "lat": 45.548,
     "lng": -93.918,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "152 Club",
-    "city": "Albertville",
-    "type": "meat",
-    "day": "Saturday",
-    "time": "5PM",
-    "lat": 45.238,
-    "lng": -93.654,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "VFW 8731",
-    "city": "MonticelloClick for More Bingo Details",
-    "type": "both",
-    "day": "Sunday & Saturday",
-    "time": "3PM",
-    "lat": 45.305,
-    "lng": -93.794,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Sunken Ship Brewing Company",
-    "city": "PrincetonClick for More Bingo Details",
-    "type": "meat",
-    "day": "Sunday",
-    "time": "2PM",
-    "lat": 45.57,
-    "lng": -93.582,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "American Legion 85",
-    "city": "North BranchClick for More Bingo Details",
-    "type": "meat",
-    "day": "Monday & Thursday",
-    "time": "4:45PM",
-    "lat": 45.511,
-    "lng": -92.98,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Riverside Pub",
-    "city": "Aitkin",
-    "type": "meat",
-    "day": "Thursday",
-    "time": "5:30PM",
-    "lat": 46.533,
-    "lng": -93.709,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Green Lantern",
-    "city": "Brainerd",
-    "type": "meat",
-    "day": "Thursday",
-    "time": "6PM",
-    "lat": 46.358,
-    "lng": -94.201,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Trails Sports Bar & Grill",
-    "city": "Big LakeClick for More Bingo Details",
-    "type": "meat",
-    "day": "Wednesday & Saturday",
-    "time": "5:30PM",
-    "lat": 45.333,
-    "lng": -93.746,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "The Woods",
-    "city": "Brainerd",
-    "type": "meat",
-    "day": "Thursday & Saturday",
-    "time": "6PM",
-    "lat": 46.358,
-    "lng": -94.201,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Wintergreens Golf & Grill",
-    "city": "Isanti",
-    "type": "meat",
-    "day": "Sunday & Saturday",
-    "time": "6:30PM",
-    "lat": 45.491,
-    "lng": -93.247,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "VFW 2735",
-    "city": "Isanti",
-    "type": "meat",
-    "day": "Monday & Wednesday & Friday",
-    "time": "5:30PM",
-    "lat": 45.491,
-    "lng": -93.247,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Thirsty Buffalo Saloon",
-    "city": "BuffaloClick for More Bingo Details",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.172,
-    "lng": -93.875,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Third Rail Bar & Grill",
-    "city": "Big Lake",
-    "type": "meat",
-    "day": "Sunday & Friday",
-    "time": "6PM",
-    "lat": 45.333,
-    "lng": -93.746,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Thirsty Bison",
-    "city": "Big LakeClick for More Bingo Details",
-    "type": "meat",
-    "day": "Wednesday & Saturday",
-    "time": "5:30PM",
-    "lat": 45.333,
-    "lng": -93.746,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Ridgewood Bay Resort",
-    "city": "ZimmermanClick for More Meat Raffle Details",
-    "type": "meat",
-    "day": "Wednesday",
-    "time": "6:30PM",
-    "lat": 45.443,
-    "lng": -93.59,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Space Aliens Grill & Bar",
-    "city": "Albertville",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.238,
-    "lng": -93.654,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Thunder Brothers Brewery",
-    "city": "Isanti",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.491,
-    "lng": -93.247,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "VFW 1647",
-    "city": "Brainerd",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 46.358,
-    "lng": -94.201,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Zimmerman Bar & Grill / Angeno's Pizza",
-    "city": "Zimmerman",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.443,
-    "lng": -93.59,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Upper Deck Sports Bar & Grill",
-    "city": "Sartell",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.622,
-    "lng": -94.206,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Neighbors on the Rum",
-    "city": "Princeton",
-    "type": "meat",
-    "day": "Wednesday & Friday & Saturday",
-    "time": "6:30PM",
-    "lat": 45.57,
-    "lng": -93.582,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "Main Gate Bar & Grill",
-    "city": "Little Falls",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 45.976,
-    "lng": -94.362,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
-  },
-  {
-    "name": "FOE Eagles 287",
-    "city": "Brainerd",
-    "type": "meat",
-    "day": "Varies",
-    "time": "Check site",
-    "lat": 46.358,
-    "lng": -94.201,
-    "note": "Source: mnbarbingo.com \u2022 Updated 2026-12-15 21:36"
+    "note": "Fallback data"
   }
 ]
