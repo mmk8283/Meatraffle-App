@@ -1,10 +1,3772 @@
+[
+  {
+    "name": "Aitkin VFW Post #1727",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "5:30 PM",
+    "lat": 46.541967,
+    "lng": -93.706772,
+    "note": "Times: Wed 5:30 PM, Fri 5:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 86",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Friday",
+    "time": "2:00 PM",
+    "lat": 46.532186,
+    "lng": -93.704569,
+    "note": "Source: MN Meat Raffle Map, aitkinlegion86.org"
+  },
+  {
+    "name": "Barnacles Resort & Campground",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 46.367433,
+    "lng": -93.612431,
+    "note": "Source: MN Meat Raffle Map, barnaclesresort.com"
+  },
+  {
+    "name": "Riverside Pub",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 46.533712,
+    "lng": -93.703086,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Landing",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 46.516688,
+    "lng": -93.706329,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "152 Club Bar & Grill",
+    "city": "Albertville",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "",
+    "lat": 45.235809,
+    "lng": -93.653837,
+    "note": "Start time for Saturday not posted. Source: 152club.com"
+  },
+  {
+    "name": "Alexandria VFW Post 936",
+    "city": "Alexandria",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.889285,
+    "lng": -95.361474,
+    "note": "Friday meat raffle 5:30 PM. Source: alexandriavfw.org"
+  },
+  {
+    "name": "Andover Lanes",
+    "city": "Andover",
+    "type": "meat",
+    "day": "Monday & Tuesday & Friday & Saturday",
+    "time": "5:30 PM",
+    "lat": 45.218092,
+    "lng": -93.313842,
+    "note": "Source: MN Meat Raffle Map, andoverlanes.com"
+  },
+  {
+    "name": "201 Tavern & Grill",
+    "city": "Anoka",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.198753,
+    "lng": -93.389238,
+    "note": "Source: MN Meat Raffle Map, 201tavern.com"
+  },
+  {
+    "name": "American Legion Edward B. Cutter Post 102",
+    "city": "Anoka",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.201359,
+    "lng": -93.396639,
+    "note": "Source: MN Meat Raffle Map, anokalegion.org"
+  },
+  {
+    "name": "Billy's Bar & Grill",
+    "city": "Anoka",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "4:30 PM",
+    "lat": 45.198489,
+    "lng": -93.389091,
+    "note": "Source: MN Meat Raffle Map, billysbargrill.com"
+  },
+  {
+    "name": "The Wheelhouse",
+    "city": "Anoka",
+    "type": "both",
+    "day": "Wednesday & Friday",
+    "time": "5:30 PM",
+    "lat": 45.1987,
+    "lng": -93.388782,
+    "note": "Meat: Fri 5:30 PM; Horse racing: Wed 5:30 PM; Meat raffle Fri 5:30 PM; electronic horse racing Wed 5:30 PM. Source: thewheelhousemn.com"
+  },
+  {
+    "name": "American Legion Post 1776",
+    "city": "Apple Valley",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "4:30 PM",
+    "lat": 44.737726,
+    "lng": -93.221681,
+    "note": "Source: MN Meat Raffle Map, post1776.com"
+  },
+  {
+    "name": "Welsch's Big 10 Tavern",
+    "city": "Arden Hills",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.083896,
+    "lng": -93.182102,
+    "note": "Spring Lake Park Lions. Source: slplions.com"
+  },
+  {
+    "name": "Pit 611 Sports Bar & Grill",
+    "city": "Audubon",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 46.79043,
+    "lng": -95.995638,
+    "note": "Source: MN Meat Raffle Map, thepit611.com"
+  },
+  {
+    "name": "Backus Legion Post #368",
+    "city": "Backus",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.821736,
+    "lng": -94.501074,
+    "note": "Source: MN Meat Raffle Map, backuslegion.com"
+  },
+  {
+    "name": "Beach Bums Bar & Eatery",
+    "city": "Battle Lake",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.368722,
+    "lng": -95.745129,
+    "note": "Ottertail Lions meat raffle Friday 6-8 PM (2026 listing); older listings said Thursday. Source: MN Meat Raffle Map, beachbumsottertail.com, e-clubhouse.org"
+  },
+  {
+    "name": "Shoreline Restaurant",
+    "city": "Battle Lake",
+    "type": "meat",
+    "day": "Friday",
+    "time": "",
+    "lat": 46.28973,
+    "lng": -95.715564,
+    "note": "Start time for Friday not posted. Source: shorelinebattlelake.com"
+  },
+  {
+    "name": "Poncho & Lefty's",
+    "city": "Baxter",
+    "type": "meat",
+    "day": "Monday",
+    "time": "6:00 PM",
+    "lat": 46.356939,
+    "lng": -94.244973,
+    "note": "Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "Beck's Pub",
+    "city": "Becker",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.390293,
+    "lng": -93.871868,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Ruzy's Bar & Grill",
+    "city": "Bemidji",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "12:00 PM",
+    "lat": 47.453393,
+    "lng": -94.864169,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Buff",
+    "city": "Big Lake",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "12:00 PM",
+    "lat": 45.33093,
+    "lng": -93.691721,
+    "note": "meatraffles.com lists Wed 12 PM and Wed 6 PM. Source: meatraffles.com"
+  },
+  {
+    "name": "Tootsie's Tavern",
+    "city": "Big Lake",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.332313,
+    "lng": -93.751068,
+    "note": "Source: MN Meat Raffle Map, tootsiestavern.com"
+  },
+  {
+    "name": "Trails Sports Bar & Grill",
+    "city": "Big Lake",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30 PM",
+    "lat": 45.334373,
+    "lng": -93.735453,
+    "note": "Times: Wed 5:30 PM, Sat 2:00 PM. Source: meatraffles.com"
+  },
+  {
+    "name": "Bigfork Wilderness Bar and Liquor",
+    "city": "Bigfork",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 47.744293,
+    "lng": -93.653996,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Rumors",
+    "city": "Bird Island",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:30 PM",
+    "lat": 44.766636,
+    "lng": -94.895598,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Trisha's Pelican Pub",
+    "city": "Bird Island",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30 PM",
+    "lat": 44.766998,
+    "lng": -94.895379,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Invictus Brewing Co.",
+    "city": "Blaine",
+    "type": "both",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 45.160827,
+    "lng": -93.218958,
+    "note": "Meat: Fri 6:30 PM; Horse racing: Fri 7:00 PM; Spring Lake Park Lions. Source: slplions.com"
+  },
+  {
+    "name": "Ole Piper Inn",
+    "city": "Blaine",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.139278,
+    "lng": -93.234483,
+    "note": "Source: MN Meat Raffle Map, olepiperinn.com"
+  },
+  {
+    "name": "Everett McClay VFW Post 1296",
+    "city": "Bloomington",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30 PM",
+    "lat": 44.850882,
+    "lng": -93.283907,
+    "note": "Source: MN Meat Raffle Map, vfw1296mn.us"
+  },
+  {
+    "name": "Richfield Bloomington Eagles Club #3208",
+    "city": "Bloomington",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 44.83775,
+    "lng": -93.249709,
+    "note": "Times: Fri 5:00 PM, Sun 3:30 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Sports Page",
+    "city": "Bloomington",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "12:00 PM",
+    "lat": 44.839954,
+    "lng": -93.289371,
+    "note": "Source: MN Meat Raffle Map, sportspagebloomington.com"
+  },
 {
-  "name": "The Guilty Goose",
-  "city": "Zumbrota",
-  "type": "meat",
-  "day": "Saturday",
-  "time": "3:00 PM",
-  "lat": 44.294803,
-  "lng": -92.668975,
-  "note": "Source: MN Meat Raffle Map"
-}
+    "name": "B-Merri at the Woods",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 46.435097,
+    "lng": -94.172055,
+    "note": "Camp Nisswa guide lists Thu 5:30 PM; Explore Brainerd Lakes (Apr 2025) lists Thu 6 PM & Sat 5 PM. Source: campnisswa.com"
+  },
+  {
+    "name": "Brainerd American Legion Post 255",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.356663,
+    "lng": -94.198678,
+    "note": "Source: MN Meat Raffle Map, brainerdlegion255.org"
+  },
+  {
+    "name": "Brainerd Eagles Club",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.356618,
+    "lng": -94.207054,
+    "note": "2nd Friday of the month at 6 PM (Camp Nisswa 12/2025 and Explore Brainerd Lakes 2025); older map listed Monday 3 PM & Saturday 2 PM. Source: MN Meat Raffle Map, brainerdeagles.com, campnisswa.com"
+  },
+  {
+    "name": "CC's Bar",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "7:00 PM",
+    "lat": 46.359943,
+    "lng": -94.188331,
+    "note": "7-9 PM; Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "Dunmire's on the Lake",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 46.429134,
+    "lng": -94.303244,
+    "note": "Explore Brainerd Lakes guide (Apr 2025). Source: explorebrainerdlakes.com"
+  },
+  {
+    "name": "Paradise Resort Bar & Grill",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "1:00 PM",
+    "lat": 46.301332,
+    "lng": -94.035709,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Side Track Bar and Restaurant",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:00 PM",
+    "lat": 46.41367,
+    "lng": -94.286561,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Brooklyn Center American Legion",
+    "city": "Brooklyn Center",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.06592,
+    "lng": -93.325831,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Broadway Pizza",
+    "city": "Brooklyn Park",
+    "type": "meat",
+    "day": "Tuesday & Sunday",
+    "time": "6:00 PM",
+    "lat": 45.10969,
+    "lng": -93.306241,
+    "note": "Times: Tue 6:00 PM, Sun 4:00 PM. Source: MN Meat Raffle Map, broadwaypizza.com"
+  },
+  {
+    "name": "Mad Jacks Sports Cafe",
+    "city": "Brooklyn Park",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30 PM",
+    "lat": 45.095088,
+    "lng": -93.379767,
+    "note": "Times: Wed 5:30 PM, Sat 3:30 PM. Source: MN Meat Raffle Map, madjacksbrooklynpark.com"
+  },
+  {
+    "name": "Minneapolis Elks #44",
+    "city": "Brooklyn Park",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 45.09544,
+    "lng": -93.317281,
+    "note": "Source: MN Meat Raffle Map, minneapoliselks44.org"
+  },
+  {
+    "name": "Palmer Lake VFW Post 3915",
+    "city": "Brooklyn Park",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "5:00 PM",
+    "lat": 45.095656,
+    "lng": -93.318151,
+    "note": "Source: MN Meat Raffle Map, palmerlakevfw.org"
+  },
+  {
+    "name": "Browerville Liquor Store",
+    "city": "Browerville",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.08495,
+    "lng": -94.86768,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Buffalo American Legion",
+    "city": "Buffalo",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "5:30 PM",
+    "lat": 45.167472,
+    "lng": -93.857534,
+    "note": "Times: Tue 5:30 PM, Fri 6:00 PM. Source: MN Meat Raffle Map, buffalolegion.org"
+  },
+  {
+    "name": "Cannon Falls VFW Post #4452",
+    "city": "Cannon Falls",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.508704,
+    "lng": -92.906197,
+    "note": "Source: MN Meat Raffle Map, cannonfallsvfw.com"
+  },
+  {
+    "name": "Third Base Sports Bar",
+    "city": "Carlton",
+    "type": "meat",
+    "day": "Monday",
+    "time": "5:30 PM",
+    "lat": 46.664258,
+    "lng": -92.425407,
+    "note": "Source: MN Meat Raffle Map, thirdbasebar.com"
+  },
+  {
+    "name": "Jake's on the Lakes",
+    "city": "Center City",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.391054,
+    "lng": -92.817868,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Kelly's Korner",
+    "city": "Centerville",
+    "type": "meat",
+    "day": "Tuesday & Friday & Saturday",
+    "time": "6:30 PM",
+    "lat": 45.163791,
+    "lng": -93.05597,
+    "note": "Times: Tue 6:30 PM, Fri 6:00 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, kellyskorner.us"
+  },
+  {
+    "name": "Wiseguys Pizza & Pub",
+    "city": "Centerville",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.163354,
+    "lng": -93.04145,
+    "note": "Source: MN Meat Raffle Map, wiseguyspizzaandpub.com"
+  },
+  {
+    "name": "Broadway Pizza (Champlin)",
+    "city": "Champlin",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.157415,
+    "lng": -93.39318,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Chanhassen Legion",
+    "city": "Chanhassen",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 44.858872,
+    "lng": -93.527293,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Chaska Legion",
+    "city": "Chaska",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 44.787449,
+    "lng": -93.601481,
+    "note": "Source: MN Meat Raffle Map, chaskalegion.org"
+  },
+  {
+    "name": "Chaska VFW",
+    "city": "Chaska",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.791353,
+    "lng": -93.60925,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Cy's Bar and Grill",
+    "city": "Chaska",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 44.788508,
+    "lng": -93.602668,
+    "note": "Source: MN Meat Raffle Map, cysbar.com"
+  },
+  {
+    "name": "Sticks Tavern",
+    "city": "Chaska",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.769714,
+    "lng": -93.699371,
+    "note": "Source: MN Meat Raffle Map, stickstavernmn.com"
+  },
+  {
+    "name": "Smitty's Bar & Grill",
+    "city": "Chisago City",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.37274,
+    "lng": -92.889387,
+    "note": "Source: MN Meat Raffle Map, smittyschisago.com"
+  },
+  {
+    "name": "T & T DOM",
+    "city": "Chisholm",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 47.489446,
+    "lng": -92.882591,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Cowboy's Saloon",
+    "city": "Circle Pines",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:00 PM",
+    "lat": 45.135392,
+    "lng": -93.172113,
+    "note": "Source: MN Meat Raffle Map, cowboyssaloon.co"
+  },
+  {
+    "name": "Station 57",
+    "city": "Circle Pines",
+    "type": "meat",
+    "day": "Thursday & Friday",
+    "time": "6:00 PM",
+    "lat": 45.13487,
+    "lng": -93.172451,
+    "note": "Times: Thu 6:00 PM, Fri 5:30 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Clearwater American Legion Post #323",
+    "city": "Clearwater",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.416809,
+    "lng": -94.050438,
+    "note": "Source: MN Meat Raffle Map, clearwaterlegion.org"
+  },
+  {
+    "name": "Cloquet Labor Temple Bar and Lounge",
+    "city": "Cloquet",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "4:30 PM",
+    "lat": 46.722477,
+    "lng": -92.448802,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Grumpy's Bar",
+    "city": "Cold Spring",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:30 PM",
+    "lat": 45.456012,
+    "lng": -94.428361,
+    "note": "Source: MN Meat Raffle Map"
+  },
+{
+    "name": "Columbia Heights VFW Post #230",
+    "city": "Columbia Heights",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.049545,
+    "lng": -93.24781,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Miller's Corner Bar and Grill",
+    "city": "Columbia Heights",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:30 PM",
+    "lat": 45.041158,
+    "lng": -93.257767,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Sarna's Classic Grill",
+    "city": "Columbia Heights",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.040386,
+    "lng": -93.262482,
+    "note": "Source: MN Meat Raffle Map, sarnasmn.com"
+  },
+  {
+    "name": "Tasty Pizza",
+    "city": "Columbia Heights",
+    "type": "meat",
+    "day": "Tuesday & Thursday",
+    "time": "5:00 PM",
+    "lat": 45.050537,
+    "lng": -93.249501,
+    "note": "Source: MN Meat Raffle Map, tastypizzatogo.com"
+  },
+  {
+    "name": "Barrel House Bar and Cafe",
+    "city": "Coon Rapids",
+    "type": "both",
+    "day": "Thursday & Friday & Sunday",
+    "time": "6:00 PM",
+    "lat": 45.179133,
+    "lng": -93.315741,
+    "note": "Meat: Thu 6:00 PM; Horse racing: Fri 6:00 PM, Sun 12:00 PM; Meat raffle Thu 6 PM; horse races Fri 6 PM & Sun 12 PM. Source: barrelhousebarandcafe.com, hacksmeats.com"
+  },
+  {
+    "name": "Broadway Pizza - Coon Rapids",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Tuesday & Saturday",
+    "time": "11:30 AM",
+    "lat": 45.205558,
+    "lng": -93.353524,
+    "note": "Times: Tue 11:30 AM, Sat 6:30 PM. Source: meatraffles.com"
+  },
+  {
+    "name": "CR Billiards (CRs Sports Bar)",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 45.125179,
+    "lng": -93.271211,
+    "note": "Times: Fri 6:00 PM, Sat 3:00 PM; Same address as CRs Sports Bar on MN Meat Raffle Map (Sat 4 PM). Source: MN Meat Raffle Map, hacksmeats.com"
+  },
+  {
+    "name": "Chanticlear Pizza Grill",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 45.183289,
+    "lng": -93.337932,
+    "note": "Times: Fri 6:00 PM, Sat 7:00 PM; Hackenmueller Meats events calendar. Source: hacksmeats.com"
+  },
+  {
+    "name": "Coon Rapids VFW Post 9625",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "5:30 PM",
+    "lat": 45.161172,
+    "lng": -93.315678,
+    "note": "Source: MN Meat Raffle Map, coonrapidsvfw.com"
+  },
+  {
+    "name": "Jellybean and Julia's BBQ",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.167921,
+    "lng": -93.330769,
+    "note": "Source: MN Meat Raffle Map, jellybeanandjulias.com"
+  },
+  {
+    "name": "Scoops Pub",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.176849,
+    "lng": -93.278195,
+    "note": "Source: MN Meat Raffle Map, scoopspub.com"
+  },
+  {
+    "name": "Shortstop Bar & Grill",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 45.177234,
+    "lng": -93.277187,
+    "note": "Source: MN Meat Raffle Map, shortstopbar.com"
+  },
+  {
+    "name": "The Stanchion Bar",
+    "city": "Corcoran",
+    "type": "meat",
+    "day": "Thursday & Sunday",
+    "time": "5:30 PM",
+    "lat": 45.094587,
+    "lng": -93.546551,
+    "note": "Times: Thu 5:30 PM, Sun 4:00 PM. Source: MN Meat Raffle Map, thestanchionbar.com"
+  },
+  {
+    "name": "Cromwell Liquor Store",
+    "city": "Cromwell",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.679831,
+    "lng": -92.881086,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Bridge Tavern",
+    "city": "Crosby",
+    "type": "meat",
+    "day": "Thursday & Saturday & Sunday",
+    "time": "6:00 PM",
+    "lat": 46.545461,
+    "lng": -93.957809,
+    "note": "Times: Thu 6:00 PM, Sat 5:00 PM, Sun 5:00 PM; Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "Crosby Bar",
+    "city": "Crosby",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:30 PM",
+    "lat": 46.482315,
+    "lng": -93.956715,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Spalding House",
+    "city": "Crosby",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:30 PM",
+    "lat": 46.48255,
+    "lng": -93.95263,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "14 Lakes Brewing Company",
+    "city": "Crosslake",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 46.687027,
+    "lng": -94.112126,
+    "note": "Source: MN Meat Raffle Map, 14lakes.com"
+  },
+  {
+    "name": "Cedar Chest",
+    "city": "Crosslake",
+    "type": "meat",
+    "day": "Monday",
+    "time": "5:30 PM",
+    "lat": 46.635433,
+    "lng": -94.118572,
+    "note": "Source: MN Meat Raffle Map, cedarchestcrosslake.com"
+  },
+  {
+    "name": "Crosslake American Legion Post 500",
+    "city": "Crosslake",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "5:00 PM",
+    "lat": 46.662442,
+    "lng": -94.112111,
+    "note": "Times: Tue 5:00 PM, Fri 6:30 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Moonlight Bay",
+    "city": "Crosslake",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 46.698357,
+    "lng": -94.116501,
+    "note": "Source: MN Meat Raffle Map, moonlitebay.com"
+  },
+  {
+    "name": "The Bourbon Room",
+    "city": "Crosslake",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 46.705742,
+    "lng": -94.121523,
+    "note": "Source: MN Meat Raffle Map, bourbonroommn.com"
+  },
+  {
+    "name": "Big Louie's - Crystal",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "4:00 PM",
+    "lat": 45.048494,
+    "lng": -93.357795,
+    "note": "Times: Wed 4:00 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, biglouiesbarandgrill.com, hacksmeats.com"
+  },
+  {
+    "name": "Cam's Bar and Eatery",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "6:00 PM",
+    "lat": 45.069209,
+    "lng": -93.388126,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Crystal VFW Post 494",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "4:00 PM",
+    "lat": 45.054399,
+    "lng": -93.347333,
+    "note": "Times: Fri 4:00 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, crystalvfw.com, hacksmeats.com"
+  },
+  {
+    "name": "Rostamo's Bar and Grill",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.062479,
+    "lng": -93.362985,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Steve O's Bar & Grill",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Tuesday & Wednesday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.042698,
+    "lng": -93.351365,
+    "note": "Source: MN Meat Raffle Map, steveosbar.com"
+  },
+  {
+    "name": "2 Tall Tavern",
+    "city": "Cushing",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 46.22051,
+    "lng": -94.640924,
+    "note": "Source: MN Meat Raffle Map, 2talltavern.com"
+  },
+  {
+    "name": "Woodtick Inn",
+    "city": "Cuyuna",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 46.517619,
+    "lng": -93.922945,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Bootleggers Bar & Grill",
+    "city": "Deer Creek",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 46.390757,
+    "lng": -95.321044,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Deerstand Restaurant and Bar",
+    "city": "Deerwood",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 46.47425,
+    "lng": -93.890483,
+    "note": "Source: MN Meat Raffle Map, deerstandrestaurant.com"
+  },
+  {
+    "name": "Dave's Town Club",
+    "city": "Delano",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.041529,
+    "lng": -93.788796,
+    "note": "Source: MN Meat Raffle Map"
+  },
+{
+    "name": "Delano American Legion Post #377",
+    "city": "Delano",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.042618,
+    "lng": -93.791761,
+    "note": "Times: Fri 5:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Dent's Triple Play Liquors",
+    "city": "Dent",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 46.553821,
+    "lng": -95.716207,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Forest Hills Resort",
+    "city": "Detroit Lakes",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 46.839283,
+    "lng": -95.923229,
+    "note": "Meat raffle every Wednesday 5:30 PM; seasonal resort. Source: hsofthelakes.org"
+  },
+  {
+    "name": "Long Bridge Bar, Grill and Marina",
+    "city": "Detroit Lakes",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 46.782059,
+    "lng": -95.847009,
+    "note": "Ultra Snowmobile Club meat raffles, summer Thursdays 5:30 PM (May-Sep 2026 listings); likely seasonal. Source: happeningnext.com"
+  },
+  {
+    "name": "Zoo on 22 (formerly TJ's Booze & Bistro)",
+    "city": "Detroit Lakes",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 46.745833,
+    "lng": -95.962535,
+    "note": "Meat raffles every Friday evening all year (Humane Society of the Lakes gaming); 5 PM from MN Meat Raffle Map. Source: MN Meat Raffle Map, hsofthelakes.org"
+  },
+  {
+    "name": "Gopher Bar and Grill",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 46.739084,
+    "lng": -92.166161,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Kom-On-Inn",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.738712,
+    "lng": -92.168883,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Mr. D's Bar & Grill",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "5:00 PM",
+    "lat": 46.739195,
+    "lng": -92.168288,
+    "note": "Source: MN Meat Raffle Map, mrdsbar.com"
+  },
+  {
+    "name": "Players Sports Bar",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:30 PM",
+    "lat": 46.750899,
+    "lng": -92.151914,
+    "note": "Source: MN Meat Raffle Map, playerssportsbarduluth.com"
+  },
+  {
+    "name": "Rustic Bar",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:30 PM",
+    "lat": 46.739095,
+    "lng": -92.166918,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Dry Dock Bar and Restaurant",
+    "city": "Duluth",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:00 PM",
+    "lat": 46.713805,
+    "lng": -92.279418,
+    "note": "Source: MN Meat Raffle Map, drydockduluth.com"
+  },
+  {
+    "name": "Bald Man Brewing",
+    "city": "Eagan",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 44.820068,
+    "lng": -93.211475,
+    "note": "Source: MN Meat Raffle Map, baldmanbrewing.com"
+  },
+  {
+    "name": "Coopers Tap House",
+    "city": "Eagan",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 44.806298,
+    "lng": -93.108002,
+    "note": "Source: MN Meat Raffle Map, cooperstaphouse15.com"
+  },
+  {
+    "name": "Ernie's on Gull",
+    "city": "East Gull Lake",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 46.422409,
+    "lng": -94.364912,
+    "note": "Explore Brainerd Lakes guide (Apr 2025). Source: explorebrainerdlakes.com"
+  },
+  {
+    "name": "Valley Inn",
+    "city": "Eden Valley",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.324109,
+    "lng": -94.546217,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Elk River American Legion Post 112",
+    "city": "Elk River",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.303596,
+    "lng": -93.563525,
+    "note": "Times: Fri 5:00 PM, Sun 3:00 PM; Also electronic racing first Thursday monthly. Source: MN Meat Raffle Map, elkriverlegion112.com"
+  },
+  {
+    "name": "Zaverl's Bar",
+    "city": "Ely",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 47.903298,
+    "lng": -91.859083,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Big Al's Bar and Grill",
+    "city": "Emily",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "6:30 PM",
+    "lat": 46.661935,
+    "lng": -93.953184,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Granny's Bar & Grill",
+    "city": "Emily",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "5:00 PM",
+    "lat": 46.789246,
+    "lng": -93.966905,
+    "note": "Times: Tue 5:00 PM, Fri 6:00 PM. Source: MN Meat Raffle Map, grannysbarandgrill.com"
+  },
+  {
+    "name": "Log Cabin Bar",
+    "city": "Emily",
+    "type": "meat",
+    "day": "Wednesday & Saturday & Sunday",
+    "time": "4:30 PM",
+    "lat": 46.731178,
+    "lng": -93.957694,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Our Place -on 3rd.-",
+    "city": "Faribault",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 44.293876,
+    "lng": -93.269306,
+    "note": "Source: MN Meat Raffle Map, ourplaceon3rd.com"
+  },
+  {
+    "name": "Fergus Falls VFW Post 612",
+    "city": "Fergus Falls",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:00 PM",
+    "lat": 46.281391,
+    "lng": -96.068442,
+    "note": "Fridays 4 PM per Fergus Falls Journal ad (published Oct 2023; may be outdated). Source: local.fergusfallsjournal.com"
+  },
+  {
+    "name": "Fifty Lakes Bar & Bottle Shop",
+    "city": "Fifty Lakes",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 46.737423,
+    "lng": -94.05064,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Stone Creek Golf Course",
+    "city": "Foley",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 45.662443,
+    "lng": -93.892553,
+    "note": "Every Wednesday 6 PM. Source: stonecreekfoley.com"
+  },
+  {
+    "name": "Foreston Municipal Liquor Store",
+    "city": "Foreston",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:30 PM",
+    "lat": 45.734346,
+    "lng": -93.711076,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Frazee VFW 7702",
+    "city": "Frazee",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 46.728087,
+    "lng": -95.701027,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Forgotten Star Brewing",
+    "city": "Fridley",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 45.05594,
+    "lng": -93.27354,
+    "note": "Fridays 7 PM. Source: hacksmeats.com"
+  },
+  {
+    "name": "Fridley American Legion Post 303",
+    "city": "Fridley",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.102011,
+    "lng": -93.237517,
+    "note": "Source: MN Meat Raffle Map, fridleyamericanlegion.org"
+  },
+  {
+    "name": "Route 47 Pub & Grub",
+    "city": "Fridley",
+    "type": "both",
+    "day": "Tuesday & Friday & Sunday",
+    "time": "5:30 PM",
+    "lat": 45.110134,
+    "lng": -93.263986,
+    "note": "Meat: Tue 5:30 PM, Fri 5:30 PM, Sun 3:00 PM; Horse racing: Tue 5:30 PM; Fridley Lions; horse racing Tuesdays 5:30 PM; Sunday meat raffle 3 PM per Hackenmueller Meats (Lions page says 4 PM). Source: fridleylions.org, hacksmeats.com"
+  },
+  {
+    "name": "Shortstop Bar & Grill (Fridley)",
+    "city": "Fridley",
+    "type": "both",
+    "day": "Wednesday & Friday & Saturday & Sunday",
+    "time": "5:30 PM",
+    "lat": 45.081928,
+    "lng": -93.238371,
+    "note": "Meat: Wed 5:30 PM, Fri 6:00 PM, Sun 2:00 PM; Horse racing: Fri 5:30 PM, Sat 4:30 PM; Fridley Lions: horse racing Fri 5:30 PM & Sat 4:30 PM. Source: MN Meat Raffle Map, shortstopbar.com, fridleylions.org, hacksmeats.com"
+  },
+  {
+    "name": "Two Stooges Sports Bar & Grill",
+    "city": "Fridley",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 45.09844,
+    "lng": -93.26333,
+    "note": "Every other Thursday 5:30 PM. Source: fridleylions.org, hacksmeats.com"
+  },
+  {
+    "name": "Neisen's Bar",
+    "city": "Gaylord",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 44.553307,
+    "lng": -94.221242,
+    "note": "Source: MN Meat Raffle Map"
+  },
+{
+    "name": "Captains Bar & Grill",
+    "city": "Glenwood",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 45.651227,
+    "lng": -95.419803,
+    "note": "Source: MN Meat Raffle Map, captainsbarandgrill.com"
+  },
+  {
+    "name": "Chester Bird American Legion Post 523",
+    "city": "Golden Valley",
+    "type": "meat",
+    "day": "Wednesday & Sunday",
+    "time": "5:30 PM",
+    "lat": 44.978803,
+    "lng": -93.344608,
+    "note": "Times: Wed 5:30 PM, Sun 2:00 PM. Source: MN Meat Raffle Map, chesterbird.org"
+  },
+  {
+    "name": "JJ's Clubhouse",
+    "city": "Golden Valley",
+    "type": "both",
+    "day": "Tuesday & Wednesday",
+    "time": "5:00 PM",
+    "lat": 44.971431,
+    "lng": -93.361712,
+    "note": "Meat: Tue 5:00 PM; Horse racing: Wed 5:00 PM; Meat raffle Tue 5 PM; horse racing tabs Wednesdays 5 PM. Source: hacksmeats.com, jjsclubhousemn.com"
+  },
+  {
+    "name": "Grand Rapids Aerie #2469",
+    "city": "Grand Rapids",
+    "type": "meat",
+    "day": "Thursday & Friday & Saturday",
+    "time": "5:30 PM",
+    "lat": 47.212746,
+    "lng": -93.527738,
+    "note": "Times: Thu 5:30 PM, Fri 5:30 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, minnesotaeagles.com"
+  },
+  {
+    "name": "American Legion Post 202",
+    "city": "Hackensack",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 46.931948,
+    "lng": -94.521305,
+    "note": "Source: MN Meat Raffle Map, legionpost202.com"
+  },
+  {
+    "name": "Maxx Bar",
+    "city": "Ham Lake",
+    "type": "meat",
+    "day": "Friday & Saturday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.290947,
+    "lng": -93.233148,
+    "note": "Times: Fri 5:00 PM, Sat 2:00 PM, Sun 2:00 PM. Source: MN Meat Raffle Map, maxxbarandgrill.com"
+  },
+  {
+    "name": "In Kahoots",
+    "city": "Hamel",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:30 PM",
+    "lat": 45.040284,
+    "lng": -93.523511,
+    "note": "Source: MN Meat Raffle Map, innkahootsbar.com"
+  },
+  {
+    "name": "Dugarel's Bar & Grill",
+    "city": "Hastings",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 44.71357,
+    "lng": -92.851399,
+    "note": "Source: MN Meat Raffle Map, dugarels.com"
+  },
+  {
+    "name": "Oakwood Supper Club & Golf Course",
+    "city": "Henning",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.325206,
+    "lng": -95.5026,
+    "note": "Ottertail Lions meat raffle Friday 6-8 PM (2026 listing). Source: MN Meat Raffle Map, e-clubhouse.org"
+  },
+  {
+    "name": "Ryders Saloon",
+    "city": "Henriette",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.868668,
+    "lng": -93.123499,
+    "note": "Source: MN Meat Raffle Map, ryderssaloon.com"
+  },
+  {
+    "name": "Woodtick Lounge",
+    "city": "Hewitt",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.325703,
+    "lng": -95.086682,
+    "note": "Source: MN Meat Raffle Map, woodticklounge.com"
+  },
+  {
+    "name": "The Highway 5",
+    "city": "Hibbing",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 47.572791,
+    "lng": -93.001963,
+    "note": "Meat raffle Thursdays 6 PM (ads Sep-Nov 2026). Source: marketplace.apg-mn.com"
+  },
+  {
+    "name": "Hard Times in Hillman",
+    "city": "Hillman",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 46.004069,
+    "lng": -93.887469,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Bogey’s On Main",
+    "city": "Hinckley",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 46.01544,
+    "lng": -92.942435,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Hopkins American Legion Post #320",
+    "city": "Hopkins",
+    "type": "both",
+    "day": "Wednesday & Saturday",
+    "time": "5:00 PM",
+    "lat": 44.923775,
+    "lng": -93.41569,
+    "note": "Meat: Wed 5:00 PM, Sat 4:00 PM; Horse racing: Wed 5:00 PM, Sat 4:00 PM; Meat raffle & horse races Wednesdays 5 PM and Saturdays 4 PM. Source: MN Meat Raffle Map, legion320.org"
+  },
+  {
+    "name": "Hopkins VFW",
+    "city": "Hopkins",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30 PM",
+    "lat": 44.9224,
+    "lng": -93.42727,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Mainstreet Bar & Grill",
+    "city": "Hopkins",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:00 PM",
+    "lat": 44.924304,
+    "lng": -93.410873,
+    "note": "Times: Thu 5:00 PM, Sat 4:00 PM. Source: MN Meat Raffle Map, mainstreetbar.com"
+  },
+  {
+    "name": "Tuttles",
+    "city": "Hopkins",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30 PM",
+    "lat": 44.92222,
+    "lng": -93.42648,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Wild Boar Bar and Grill",
+    "city": "Hopkins",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "7:00 PM",
+    "lat": 44.924124,
+    "lng": -93.413798,
+    "note": "Times: Thu 7:00 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, wildboarbarandgrill.com"
+  },
+  {
+    "name": "Howard Lake American Legion Post 145",
+    "city": "Howard Lake",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 45.060172,
+    "lng": -94.068572,
+    "note": "Times: Fri 6:00 PM, Sat 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 602",
+    "city": "Hugo",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "6:30 PM",
+    "lat": 45.15212,
+    "lng": -92.997868,
+    "note": "Source: MN Meat Raffle Map, hugolegion.com"
+  },
+  {
+    "name": "Blue Heron Grill",
+    "city": "Hugo",
+    "type": "meat",
+    "day": "Monday & Thursday",
+    "time": "5:00 PM",
+    "lat": 45.164529,
+    "lng": -93.017016,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Town Tavern",
+    "city": "Ironton",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 46.477282,
+    "lng": -93.975782,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "VFW Post 2735",
+    "city": "Isanti",
+    "type": "meat",
+    "day": "Monday & Wednesday & Friday",
+    "time": "5:30 PM",
+    "lat": 45.486789,
+    "lng": -93.246448,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Wintergreens Golf & Grill",
+    "city": "Isanti",
+    "type": "meat",
+    "day": "Tuesday & Thursday & Friday & Saturday & Sunday",
+    "time": "6:30 PM",
+    "lat": 45.491769,
+    "lng": -93.240882,
+    "note": "Times: Tue 6:30 PM, Thu 6:30 PM, Fri 7:30 PM, Sat 7:30 PM, Sun 3:00 PM; Schedule from venue site. Source: MN Meat Raffle Map, wintergreensgolfandgrill.com"
+  },
+  {
+    "name": "Beckham's Bar & Bistro",
+    "city": "Isle",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.138217,
+    "lng": -93.469675,
+    "note": "Source: MN Meat Raffle Map, beckhamsbarandbistro.com"
+  },
+  {
+    "name": "Castaway's Resort",
+    "city": "Isle",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:30 PM",
+    "lat": 46.328074,
+    "lng": -93.523599,
+    "note": "Times: Thu 5:30 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, castawaysonmillelacs.com"
+  },
+  {
+    "name": "Isle Municipal Liquor Store",
+    "city": "Isle",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:30 PM",
+    "lat": 46.137713,
+    "lng": -93.467998,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "MSA Flagship",
+    "city": "Isle",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.218888,
+    "lng": -93.524928,
+    "note": "Source: MN Meat Raffle Map, msaflagship.com"
+  },
+  {
+    "name": "Nitti's Hunters Point Resort",
+    "city": "Isle",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:30 PM",
+    "lat": 46.246577,
+    "lng": -93.529433,
+    "note": "Times: Fri 5:30 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, hunterspointresort.com"
+  },
+  {
+    "name": "Jenkins VFW Post #3839",
+    "city": "Jenkins",
+    "type": "meat",
+    "day": "Friday & Saturday & Sunday",
+    "time": "5:00 PM",
+    "lat": 46.645184,
+    "lng": -94.332883,
+    "note": "Times: Fri 5:00 PM, Sat 4:00 PM, Sun 4:00 PM. Source: MN Meat Raffle Map, vfwjenkins.org"
+  },
+  {
+    "name": "Snarky Loon Brewing Co",
+    "city": "Jenkins",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 46.638003,
+    "lng": -94.329072,
+    "note": "Explore Brainerd Lakes guide (Apr 2025). Source: explorebrainerdlakes.com"
+  },
+{
+    "name": "Kenyon VFW Post #141",
+    "city": "Kenyon",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 44.271778,
+    "lng": -92.987166,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Pete's Bar",
+    "city": "La Crescent",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 43.895903,
+    "lng": -91.343827,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Lake City VFW Post #8729",
+    "city": "Lake City",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 44.450546,
+    "lng": -92.266347,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Port 104",
+    "city": "Lake City",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30 PM",
+    "lat": 44.450297,
+    "lng": -92.266295,
+    "note": "1st and 3rd Saturday. Source: MN Meat Raffle Map, port104.com"
+  },
+  {
+    "name": "Trappers Bar and Grill",
+    "city": "Lino Lakes",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.154146,
+    "lng": -93.133313,
+    "note": "Source: MN Meat Raffle Map, trappersbarandgrill.net"
+  },
+  {
+    "name": "Little Sauk American Legion Post 417",
+    "city": "Long Prairie",
+    "type": "both",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 45.86392,
+    "lng": -94.917873,
+    "note": "Meat: Fri 7:00 PM; Horse racing: Fri 7:00 PM; Meat raffles & animated horse races Fridays 7 PM. Source: allevents.in"
+  },
+  {
+    "name": "Anchorage Inn",
+    "city": "Longville",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 46.979411,
+    "lng": -94.124386,
+    "note": "Source: MN Meat Raffle Map, anchorageinnmn.com"
+  },
+  {
+    "name": "Docksider",
+    "city": "Longville",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 46.986125,
+    "lng": -94.212267,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Patrick's Fine Dining",
+    "city": "Longville",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 46.98507,
+    "lng": -94.214431,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Lowry Legion Post #429",
+    "city": "Lowry",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.705559,
+    "lng": -95.518523,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "JC's Bar & Grill",
+    "city": "Maple Grove",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 45.104668,
+    "lng": -93.452187,
+    "note": "Source: MN Meat Raffle Map, jcbarandgrill.com"
+  },
+  {
+    "name": "Lookout Bar and Grill",
+    "city": "Maple Grove",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 45.1123,
+    "lng": -93.44112,
+    "note": "Source: MN Meat Raffle Map, lookoutbarandgrill.com"
+  },
+  {
+    "name": "Mama G's Sports Bar and Restaurant",
+    "city": "Maple Grove",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.131799,
+    "lng": -93.522569,
+    "note": "Source: MN Meat Raffle Map, mamags.com"
+  },
+  {
+    "name": "Maple Lake Legion Post #131",
+    "city": "Maple Lake",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:30 PM",
+    "lat": 45.229168,
+    "lng": -94.004517,
+    "note": "Times: Fri 5:30 PM, Sun 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The V By HH",
+    "city": "Maple Lake",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:30 PM",
+    "lat": 45.231537,
+    "lng": -94.00417,
+    "note": "Times: Fri 5:30 PM, Sun 5:00 PM. Source: MN Meat Raffle Map, thevbyhh.com"
+  },
+  {
+    "name": "McCarrons Pub & Grill",
+    "city": "Maplewood",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 45.000574,
+    "lng": -93.105566,
+    "note": "Times: Fri 6:00 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, mccarronspub.com"
+  },
+  {
+    "name": "Heldt's Bar",
+    "city": "Mayer",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 44.886562,
+    "lng": -93.888413,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Mac's Park Place",
+    "city": "Mazeppa",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 44.215098,
+    "lng": -92.481771,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Bann's Bar & Restaurant",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 46.695877,
+    "lng": -93.2504,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Fisherman's Bay",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:00 PM",
+    "lat": 46.752131,
+    "lng": -93.327899,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Horseshoe Lake Inn",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 46.719637,
+    "lng": -93.203717,
+    "note": "Source: MN Meat Raffle Map, horseshoelakeinn.com"
+  },
+  {
+    "name": "Mark's Bar",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 46.610658,
+    "lng": -93.311451,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "McGregor VFW Post #2747",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 46.608387,
+    "lng": -93.307506,
+    "note": "Times: Fri 5:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Prairie River Retreat",
+    "city": "McGregor",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.757259,
+    "lng": -93.249464,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Andy's Bar & Grill",
+    "city": "Merrifield",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:30 PM",
+    "lat": 46.4822,
+    "lng": -94.172775,
+    "note": "Saturday 4:30 PM at 35453 County Road 3, Crosslake per Camp Nisswa guide (12/2025); older map listed Tuesday 5:30 PM. Source: MN Meat Raffle Map, andysmerrifield.com, campnisswa.com"
+  },
+  {
+    "name": "Harpo's (Merrifield Marathon)",
+    "city": "Merrifield",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:00 PM",
+    "lat": 46.46457,
+    "lng": -94.171733,
+    "note": "Wednesday 5 PM per Camp Nisswa guide; older map listed 6:30 PM. Source: MN Meat Raffle Map, campnisswa.com"
+  },
+  {
+    "name": "Mission Tavern",
+    "city": "Merrifield",
+    "type": "meat",
+    "day": "Tuesday & Sunday",
+    "time": "5:30 PM",
+    "lat": 46.579198,
+    "lng": -94.130859,
+    "note": "Times: Tue 5:30 PM, Sun 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Timber Valley Grille",
+    "city": "Milaca",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 45.764782,
+    "lng": -93.653531,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Miltona Liquor Store",
+    "city": "Miltona",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:00 PM",
+    "lat": 46.043811,
+    "lng": -95.291876,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "BJ's Liquor Lounge",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 44.998856,
+    "lng": -93.281465,
+    "note": "Source: MN Meat Raffle Map, nemplsbeer.com"
+  },
+  {
+    "name": "Bull's Horn Food and Drink",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Monday",
+    "time": "6:00 PM",
+    "lat": 44.919932,
+    "lng": -93.222662,
+    "note": "Source: MN Meat Raffle Map, bullshornfoodanddrink.com"
+  },
+  {
+    "name": "Bunny's Bar & Grill NE",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 44.999194,
+    "lng": -93.271607,
+    "note": "Source: MN Meat Raffle Map, bunnysbarandgrill.com"
+  },
+{
+    "name": "Cardinal Bar and Restaurant",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 44.934285,
+    "lng": -93.230063,
+    "note": "Source: MN Meat Raffle Map, cardinaltavern.com"
+  },
+  {
+    "name": "Char Bar",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 44.988208,
+    "lng": -93.280337,
+    "note": "Source: MN Meat Raffle Map, charbarmpls.com"
+  },
+  {
+    "name": "Dan Kelly's Broadway Pizza",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 44.975597,
+    "lng": -93.268873,
+    "note": "Source: MN Meat Raffle Map, broadwaypizza.com"
+  },
+  {
+    "name": "Dusty's Bar",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.000785,
+    "lng": -93.27015,
+    "note": "Source: MN Meat Raffle Map, dustysbaranddagos.com"
+  },
+  {
+    "name": "Elsie's",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 44.995087,
+    "lng": -93.266045,
+    "note": "Source: MN Meat Raffle Map, elsies.com"
+  },
+  {
+    "name": "Jimmy's Bar & Lounge",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.007331,
+    "lng": -93.261855,
+    "note": "Times: Thu 5:00 PM, Sat 3:00 PM. Source: MN Meat Raffle Map, jimmysbarnempls.com"
+  },
+  {
+    "name": "Kelly's 19th Hole",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 45.108368,
+    "lng": -93.340633,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Knight Cap Bar & Lounge",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Monday & Tuesday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.003211,
+    "lng": -93.261819,
+    "note": "Times: Mon 5:00 PM, Tue 5:00 PM, Sat 12:00 PM. Source: MN Meat Raffle Map, hacksmeats.com"
+  },
+  {
+    "name": "Mac's Industrial Sports Bar",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:00 PM",
+    "lat": 44.98802,
+    "lng": -93.256101,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Manning's Cafe",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 44.987803,
+    "lng": -93.22142,
+    "note": "Source: MN Meat Raffle Map, manningscafe.com"
+  },
+  {
+    "name": "Minneapolis Eagles #34",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "6:00 PM",
+    "lat": 44.957131,
+    "lng": -93.235822,
+    "note": "Times: Thu 6:00 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, minneapoliseagles34.org"
+  },
+  {
+    "name": "Moose On Monroe",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Wednesday & Thursday & Sunday",
+    "time": "5:00 PM",
+    "lat": 44.994779,
+    "lng": -93.252822,
+    "note": "Times: Wed 5:00 PM, Thu 5:30 PM, Sun 1:30 PM. Source: MN Meat Raffle Map, moosene.com"
+  },
+  {
+    "name": "Schuller's Tavern",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Tuesday & Thursday",
+    "time": "5:30 PM",
+    "lat": 44.985199,
+    "lng": -93.373893,
+    "note": "Times: Tue 5:30 PM, Thu 4:30 PM. Source: MN Meat Raffle Map, schullerstavern.com"
+  },
+  {
+    "name": "Shaws Bar & Grill",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 45.004007,
+    "lng": -93.263331,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Stanley's Northeast Bar Room",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.013324,
+    "lng": -93.263387,
+    "note": "Source: MN Meat Raffle Map, stanleysbarroom.com"
+  },
+  {
+    "name": "The 1029 Bar",
+    "city": "Minneapolis",
+    "type": "both",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.998104,
+    "lng": -93.268264,
+    "note": "Meat: Fri 5:30 PM; Horse racing: Fri 5:30 PM; NE Lions horse racing pull tabs Fridays 5:30 PM alongside meat raffle. Source: MN Meat Raffle Map, the1029bar.com"
+  },
+  {
+    "name": "The Joint Bar",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.963478,
+    "lng": -93.246887,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Vegas Lounge",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "6:00 PM",
+    "lat": 44.994773,
+    "lng": -93.24888,
+    "note": "Times: Thu 6:00 PM, Sat 3:00 PM. Source: MN Meat Raffle Map, vegasloungemn.com, hacksmeats.com"
+  },
+  {
+    "name": "Whitey's Old Town Saloon",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 44.98846,
+    "lng": -93.254805,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Beef 'O' Brady's",
+    "city": "Monticello",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.306337,
+    "lng": -93.796961,
+    "note": "Source: MN Meat Raffle Map, beefobradys.com"
+  },
+  {
+    "name": "Chatters Restaurant & Bar",
+    "city": "Monticello",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "12:30 PM",
+    "lat": 45.287822,
+    "lng": -93.803944,
+    "note": "Source: MN Meat Raffle Map, chattersrestaurantandbar.com"
+  },
+  {
+    "name": "Monticello VFW Post #8731",
+    "city": "Monticello",
+    "type": "both",
+    "day": "Tuesday & Saturday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.29908,
+    "lng": -93.796562,
+    "note": "Meat: Sat 3:00 PM, Sun 3:00 PM; Horse racing: Tue 5:00 PM; Meat raffle Sat & Sun 3 PM; electronic pull-tab horse racing Tuesdays 5 PM before bingo; older map also listed Monday 5:30 PM. Source: MN Meat Raffle Map, vfw8731.com, vfw8731.org"
+  },
+  {
+    "name": "Mick's Office",
+    "city": "Moorhead",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.874616,
+    "lng": -96.766996,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Midtown Tavern",
+    "city": "Moorhead",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "6:30 PM",
+    "lat": 46.875671,
+    "lng": -96.744121,
+    "note": "Times: Wed 6:30 PM, Sat 2:30 PM; Sponsored by VFW Post 1223. Source: midtowntavernfm.com"
+  },
+  {
+    "name": "Moose Lake Municipal Liquor",
+    "city": "Moose Lake",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 46.452223,
+    "lng": -92.763536,
+    "note": "2nd and 4th Saturday. Source: MN Meat Raffle Map, ci.mooselake.mn.us"
+  },
+  {
+    "name": "Last Call Liquor",
+    "city": "Morristown",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 44.232038,
+    "lng": -93.44246,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Minnetonka American Legion Post 398",
+    "city": "Mound",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 44.935817,
+    "lng": -93.658273,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Wizard's Bar",
+    "city": "Nashwauk",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 47.380291,
+    "lng": -93.168271,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Adagio's Pizza Factory",
+    "city": "New Brighton",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "6:30 PM",
+    "lat": 45.084395,
+    "lng": -93.219545,
+    "note": "Source: MN Meat Raffle Map, adagiospizza.com"
+  },
+  {
+    "name": "Big Louie's - New Brighton",
+    "city": "New Brighton",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:30 PM",
+    "lat": 45.036107,
+    "lng": -93.197511,
+    "note": "Times: Thu 5:30 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, biglouiesbarandgrill.com"
+  },
+  {
+    "name": "Outtakes Bar",
+    "city": "New Hope",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.008611,
+    "lng": -93.381761,
+    "note": "Times: Fri 5:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map, cinemagrill.com, hacksmeats.com"
+  },
+  {
+    "name": "Pub 42",
+    "city": "New Hope",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "4:00 PM",
+    "lat": 45.033408,
+    "lng": -93.377242,
+    "note": "Source: MN Meat Raffle Map, pub42.com"
+  },
+{
+    "name": "The Doublewide",
+    "city": "New Market",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.572431,
+    "lng": -93.352411,
+    "note": "Every Other Friday. Source: MN Meat Raffle Map, the-doublewide.com"
+  },
+  {
+    "name": "Corner Bar",
+    "city": "New Prague",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:45 PM",
+    "lat": 44.543421,
+    "lng": -93.577374,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Czech’ers Sports Bar",
+    "city": "New Prague",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 44.543774,
+    "lng": -93.575989,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Giesenbrau Bier Co",
+    "city": "New Prague",
+    "type": "meat",
+    "day": "Friday",
+    "time": "",
+    "lat": 44.545012,
+    "lng": -93.559179,
+    "note": "Start time for Friday not posted. Source: giesenbraubierco.com"
+  },
+  {
+    "name": "New York Mills VFW Post 3289",
+    "city": "New York Mills",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.526752,
+    "lng": -95.384874,
+    "note": "Monthly, 2nd Friday, Oct-May, 6 PM; run by NY Mills Cultural Center (season listed 2024-25; described as monthly Oct-May). Source: kulcher.org"
+  },
+  {
+    "name": "Clover Leaf Bar & Grill",
+    "city": "Newport",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 44.880541,
+    "lng": -93.001956,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Opinion Brewing Company",
+    "city": "Newport",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 44.879601,
+    "lng": -93.005102,
+    "note": "Source: MN Meat Raffle Map, opinionbrewing.com"
+  },
+  {
+    "name": "Cabin Bar",
+    "city": "Nicollet",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 44.276209,
+    "lng": -94.188618,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 627",
+    "city": "Nisswa",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30 PM",
+    "lat": 46.526113,
+    "lng": -94.293713,
+    "note": "Source: MN Meat Raffle Map, nisswalegion.com"
+  },
+  {
+    "name": "Quarterdeck Resort",
+    "city": "Nisswa",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 46.448933,
+    "lng": -94.364884,
+    "note": "Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "Ye Old Pickle Factory",
+    "city": "Nisswa",
+    "type": "meat",
+    "day": "Monday",
+    "time": "5:00 PM",
+    "lat": 46.522226,
+    "lng": -94.28822,
+    "note": "Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "American Legion Post 85",
+    "city": "North Branch",
+    "type": "meat",
+    "day": "Monday & Thursday",
+    "time": "4:45 PM",
+    "lat": 45.512517,
+    "lng": -92.9776,
+    "note": "Mondays & Thursdays 4:45 PM. Source: nbamericanlegion.com"
+  },
+  {
+    "name": "North Mankato American Legion Post 518",
+    "city": "North Mankato",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:00 PM",
+    "lat": 44.170383,
+    "lng": -94.008276,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Arthur O. Haukland VFW Post 1350",
+    "city": "North St. Paul",
+    "type": "meat",
+    "day": "Tuesday & Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.010115,
+    "lng": -92.996569,
+    "note": "Times: Tue 5:00 PM, Fri 5:00 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, vfw1350.org"
+  },
+  {
+    "name": "Northwoods Bar & Grill",
+    "city": "Nowthen",
+    "type": "meat",
+    "day": "Saturday & Sunday",
+    "time": "2:00 PM",
+    "lat": 45.328474,
+    "lng": -93.474701,
+    "note": "Source: MN Meat Raffle Map, northwoodsbar.com"
+  },
+  {
+    "name": "Back To The SRO Bar & Grill",
+    "city": "Oak Grove",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.31337,
+    "lng": -93.347414,
+    "note": "Source: MN Meat Raffle Map, backtothesro.com"
+  },
+  {
+    "name": "MC's Pub",
+    "city": "Oakdale",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 44.966749,
+    "lng": -92.984708,
+    "note": "Times: Wed 5:00 PM, Fri 5:00 PM, Sat 12:00 PM. Source: meatraffles.com"
+  },
+  {
+    "name": "Wild Boar Bar and Grill",
+    "city": "Oakdale",
+    "type": "meat",
+    "day": "Saturday & Sunday",
+    "time": "2:00 PM",
+    "lat": 44.961345,
+    "lng": -92.956077,
+    "note": "Source: MN Meat Raffle Map, wildboarbarandgrill.com"
+  },
+  {
+    "name": "Pink Diamond",
+    "city": "Ogilvie",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 45.90114,
+    "lng": -93.427664,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Brly's Den",
+    "city": "Olivia",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 44.777954,
+    "lng": -94.9891,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "BayView Bar & Grill",
+    "city": "Onamia",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 46.118998,
+    "lng": -93.603349,
+    "note": "Source: MN Meat Raffle Map, bayviewbarandgrill.net"
+  },
+  {
+    "name": "Tilly's Bar and Grill",
+    "city": "Oronoco",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:30 PM",
+    "lat": 44.15338,
+    "lng": -92.534534,
+    "note": "Source: MN Meat Raffle Map, tillysrvresort.com"
+  },
+  {
+    "name": "Osakis Municipal Liquor Store",
+    "city": "Osakis",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:30 PM",
+    "lat": 45.860703,
+    "lng": -95.134186,
+    "note": "Meat raffle Saturday 6:30 PM. Source: cityofosakis.com"
+  },
+  {
+    "name": "Osakis VFW Post 7902",
+    "city": "Osakis",
+    "type": "both",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.862313,
+    "lng": -95.140159,
+    "note": "Meat: Fri 5:30 PM; Horse racing: Fri 5:30 PM; Friday meat raffle and horse races, both start 5:30 PM. Source: vfwosakis.org"
+  },
+  {
+    "name": "Rudolph Priebe Legion Post #172",
+    "city": "Osseo",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30 PM",
+    "lat": 45.112712,
+    "lng": -93.396749,
+    "note": "Times: Wed 5:30 PM, Sat 2:00 PM. Source: MN Meat Raffle Map, legionpost172.org"
+  },
+  {
+    "name": "Boondox Bar & Grille",
+    "city": "Otsego",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:00 PM",
+    "lat": 45.282287,
+    "lng": -93.566825,
+    "note": "Source: MN Meat Raffle Map, boondoxbarandgrille.com"
+  },
+  {
+    "name": "Cowboy Jacks",
+    "city": "Otsego",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 45.282737,
+    "lng": -93.558126,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Otter Supper Club & Lodge",
+    "city": "Ottertail",
+    "type": "both",
+    "day": "Friday & Saturday",
+    "time": "6:00 PM",
+    "lat": 46.43437,
+    "lng": -95.579205,
+    "note": "Meat: Fri 6:00 PM; Horse racing: Sat 6:00 PM; Ottertail Lions: meat raffle Fri 6-8 PM; video horse races Sat 6-8 PM (listed through 2027). Source: MN Meat Raffle Map, ottersupperclub.com, ottertaillakescountry.com, member.perham.com"
+  },
+  {
+    "name": "The Woodshed Bar & Grill",
+    "city": "Ottertail",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.426624,
+    "lng": -95.561279,
+    "note": "Meat raffle every Friday 6 PM (Ottertail Rod and Gun Club bingo Thursdays). Source: MN Meat Raffle Map, woodshedbarandgrill.com"
+  },
+  {
+    "name": "Village Inn",
+    "city": "Outing",
+    "type": "meat",
+    "day": "Monday & Thursday",
+    "time": "5:00 PM",
+    "lat": 46.822855,
+    "lng": -93.937529,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Owatonna Eagles 1791",
+    "city": "Owatonna",
+    "type": "both",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 44.087852,
+    "lng": -93.224945,
+    "note": "Meat: Wed 6:30 PM; Horse racing: Wed 6:30 PM; Bingo, meat raffles and horse races Wednesdays 6:30 PM. Source: eagles1791.com"
+  },
+  {
+    "name": "Owatonna VFW Post #3723",
+    "city": "Owatonna",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.064472,
+    "lng": -93.227727,
+    "note": "Source: MN Meat Raffle Map, owatonnavfw.com"
+  },
+{
+    "name": "Park Rapids American Legion Post 212",
+    "city": "Park Rapids",
+    "type": "horse",
+    "day": "Wednesday",
+    "time": "5:15 PM",
+    "lat": 46.922008,
+    "lng": -95.044773,
+    "note": "Burgers & horse racing Wednesdays; burgers 5 PM, racing 5:15 PM. Source: parkrapidsamericanlegion.com"
+  },
+  {
+    "name": "Paynesville American Legion Post #271",
+    "city": "Paynesville",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:00 PM",
+    "lat": 45.373178,
+    "lng": -94.730624,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 49",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Monday & Tuesday & Sunday",
+    "time": "5:30 PM",
+    "lat": 46.602404,
+    "lng": -94.310945,
+    "note": "Times: Mon 5:30 PM, Tue 5:30 PM, Sun 2:00 PM. Source: MN Meat Raffle Map, pequotlegion.org"
+  },
+  {
+    "name": "Billy's Restaurant",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Tuesday & Wednesday",
+    "time": "5:30 PM",
+    "lat": 46.600379,
+    "lng": -94.244146,
+    "note": "Source: MN Meat Raffle Map, billysrestaurantbreezy.com"
+  },
+  {
+    "name": "Commander Bar & JJ’s Pub",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.592607,
+    "lng": -94.221609,
+    "note": "Source: MN Meat Raffle Map, commanderbar.com"
+  },
+  {
+    "name": "Lucky's Tavern",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Wednesday & Thursday",
+    "time": "6:00 PM",
+    "lat": 46.603244,
+    "lng": -94.31171,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Trevino's Texas Bar & Grill",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.604147,
+    "lng": -94.314731,
+    "note": "Camp Nisswa guide (updated 12/17/2025). Source: campnisswa.com"
+  },
+  {
+    "name": "Silver Moon Lounge & Steakhouse",
+    "city": "Perham",
+    "type": "both",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.602866,
+    "lng": -95.588888,
+    "note": "Meat: Fri 5:30 PM; Horse racing: Fri 5:30 PM; Meat raffles and horse racing every Friday from 5:30 PM (Perham Focus, Apr 2025); older map listed Thursday 6 PM. Source: MN Meat Raffle Map, perhamfocus.com"
+  },
+  {
+    "name": "The Salty Pickle Bar & Grill",
+    "city": "Perham",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 46.527697,
+    "lng": -95.575163,
+    "note": "Sunday 3 PM bingo includes a prime rib meat raffle (Perham Focus, Apr 2025). Source: perhamfocus.com"
+  },
+  {
+    "name": "Bootleggers Bar",
+    "city": "Pierz",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 45.982924,
+    "lng": -94.104841,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Patrick's Bar & Grill",
+    "city": "Pierz",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 45.978144,
+    "lng": -94.104214,
+    "note": "Every Other Friday. Source: MN Meat Raffle Map, patricksbar.com"
+  },
+  {
+    "name": "Red Rooster Bar and Grill",
+    "city": "Pierz",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.960354,
+    "lng": -94.115132,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Silver Bullet Bar & Grill",
+    "city": "Pierz",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.959502,
+    "lng": -94.115771,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Three Twenty Brewing Co.",
+    "city": "Pine City",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30 PM",
+    "lat": 45.828159,
+    "lng": -92.969907,
+    "note": "1st and 3rd Thursday. Source: MN Meat Raffle Map, threetwentybrewing.com"
+  },
+  {
+    "name": "Pine River American Legion",
+    "city": "Pine River",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 46.715874,
+    "lng": -94.400161,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Broadway Pizza - Plymouth",
+    "city": "Plymouth",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 45.009003,
+    "lng": -93.453777,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Hi-Way Inn",
+    "city": "Princeton",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6:00 PM",
+    "lat": 45.587558,
+    "lng": -93.452134,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Long Siding Bar & Grill",
+    "city": "Princeton",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 45.624579,
+    "lng": -93.616088,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Moonshine Bar and Grill",
+    "city": "Princeton",
+    "type": "both",
+    "day": "Monday & Thursday",
+    "time": "",
+    "lat": 45.584479,
+    "lng": -93.563035,
+    "note": "Meat: Mon; Horse racing: Thu 6:00 PM; Start time for Monday not posted. Source: moonshinebarandgrillmn.com"
+  },
+  {
+    "name": "Neighbors on the Rum",
+    "city": "Princeton",
+    "type": "both",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 45.575344,
+    "lng": -93.580225,
+    "note": "Meat: Fri 6:30 PM; Horse racing: Fri 6:30 PM; Meat raffle & horse racing Fridays 6:30 PM. Source: neighborsbarandgrill.com"
+  },
+  {
+    "name": "Shooters",
+    "city": "Princeton",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 45.586808,
+    "lng": -93.523068,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Sunken Ship Brewing",
+    "city": "Princeton",
+    "type": "both",
+    "day": "Saturday & Sunday",
+    "time": "2:00 PM",
+    "lat": 45.55525,
+    "lng": -93.583,
+    "note": "Meat: Sun 2:00 PM; Horse racing: Sat 2:00 PM; Sunday 2 PM meat raffle; Saturday 2 PM horse racing. Source: sunkenshipbrewing.com"
+  },
+  {
+    "name": "Powerhouse Bar",
+    "city": "Proctor",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:00 PM",
+    "lat": 46.746811,
+    "lng": -92.224585,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Outpost",
+    "city": "Ramsey",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.219002,
+    "lng": -93.423623,
+    "note": "Times: Fri 5:00 PM, Sat 4:00 PM. Source: MN Meat Raffle Map, jrsoutpost.com"
+  },
+  {
+    "name": "Riversbend Bar & Grill",
+    "city": "Ramsey",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "7:00 PM",
+    "lat": 45.226298,
+    "lng": -93.397019,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Bayside Tap & Steakhouse",
+    "city": "Red Wing",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 44.563278,
+    "lng": -92.548776,
+    "note": "Source: MN Meat Raffle Map, baysidetapandsteakhouse.com"
+  },
+  {
+    "name": "Redwood County VFW Post #2553",
+    "city": "Redwood Falls",
+    "type": "meat",
+    "day": "Monday & Friday",
+    "time": "5:00 PM",
+    "lat": 44.541662,
+    "lng": -95.109125,
+    "note": "Times: Mon 5:00 PM, Fri 7:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Redwood Falls American Legion Post #38",
+    "city": "Redwood Falls",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:30 PM",
+    "lat": 44.543369,
+    "lng": -95.095191,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Fred Babcock VFW Post 5555",
+    "city": "Richfield",
+    "type": "meat",
+    "day": "Wednesday & Sunday",
+    "time": "5:00 PM",
+    "lat": 44.881382,
+    "lng": -93.288113,
+    "note": "Times: Wed 5:00 PM, Sun 2:00 PM. Source: MN Meat Raffle Map, vfw5555.com"
+  },
+  {
+    "name": "Minneapolis/Richfield American Legion Post #435",
+    "city": "Richfield",
+    "type": "meat",
+    "day": "Monday & Thursday",
+    "time": "5:00 PM",
+    "lat": 44.885308,
+    "lng": -93.267216,
+    "note": "Source: MN Meat Raffle Map, mnlegion435.org"
+  },
+  {
+    "name": "Corky's",
+    "city": "Richmond",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "1:00 PM",
+    "lat": 45.453848,
+    "lng": -94.52073,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Cozy Corners Campground",
+    "city": "Richmond",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "6:30 PM",
+    "lat": 45.411137,
+    "lng": -94.517727,
+    "note": "Times: Thu 6:30 PM, Sat 4:30 PM. Source: MN Meat Raffle Map, cozycornerscampground.org"
+  },
+{
+    "name": "Haffley's Bar",
+    "city": "Richmond",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30 PM",
+    "lat": 45.453792,
+    "lng": -94.519701,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Robbinsdale Broadway Pizza (Eagles Nest Lounge)",
+    "city": "Robbinsdale",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "6:00 PM",
+    "lat": 45.028974,
+    "lng": -93.334038,
+    "note": "Source: hacksmeats.com"
+  },
+  {
+    "name": "Townies Philly Kitchen + Bar",
+    "city": "Rochester",
+    "type": "horse",
+    "day": "Saturday",
+    "time": "1:30 PM",
+    "lat": 44.013255,
+    "lng": -92.466466,
+    "note": "Pull-tab horse racing last Saturday of every month, 1:30 PM. Source: happeningnext.com"
+  },
+  {
+    "name": "VFW Post 1215 - Mess Hall Tavern & Grill",
+    "city": "Rochester",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "3:00 PM",
+    "lat": 44.068464,
+    "lng": -92.505289,
+    "note": "Source: MN Meat Raffle Map, vfw1215.org"
+  },
+  {
+    "name": "WM. T. McCoy American Legion Post #92",
+    "city": "Rochester",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "4:30 PM",
+    "lat": 44.012943,
+    "lng": -92.433264,
+    "note": "Source: MN Meat Raffle Map, post92.org"
+  },
+  {
+    "name": "Timeout Sports Bar & Grill",
+    "city": "Rock Creek",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.766205,
+    "lng": -92.982757,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Stoney Bar",
+    "city": "Rockville",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:30 PM",
+    "lat": 45.472527,
+    "lng": -94.338541,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Hideaway Bar",
+    "city": "Rockville",
+    "type": "meat",
+    "day": "Saturday & Sunday",
+    "time": "6:00 PM",
+    "lat": 45.472463,
+    "lng": -94.337653,
+    "note": "Times: Sat 6:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map, hideawaybarmn.com"
+  },
+  {
+    "name": "Broadway Pizza - Rogers",
+    "city": "Rogers",
+    "type": "meat",
+    "day": "Monday",
+    "time": "6:00 PM",
+    "lat": 45.210269,
+    "lng": -93.5499,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Rogers Municipal Bar",
+    "city": "Rogers",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 45.193209,
+    "lng": -93.551169,
+    "note": "Source: MN Meat Raffle Map, rogerswinesandspirits.com"
+  },
+  {
+    "name": "GoodFella's Bar and Grill",
+    "city": "Ronneby",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 45.681619,
+    "lng": -93.8665,
+    "note": "Source: MN Meat Raffle Map, goodfellasronneby.com"
+  },
+  {
+    "name": "Roseau American Legion Post 24",
+    "city": "Roseau",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 48.849047,
+    "lng": -95.763229,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Carbone's Pizzeria & Pub (Rosemount)",
+    "city": "Rosemount",
+    "type": "both",
+    "day": "Saturday",
+    "time": "1:00 PM",
+    "lat": 44.738604,
+    "lng": -93.12601,
+    "note": "Meat: Sat 1:00 PM; Horse racing: Sat 1:00 PM; Meat raffle & pull-tab horse racing Saturdays 1-4 PM. Source: carbonesrosemount.net"
+  },
+  {
+    "name": "Anderson-Nelson Roseville VFW Post 7555",
+    "city": "Roseville",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.023035,
+    "lng": -93.148492,
+    "note": "Times: Wed 5:00 PM, Sat 4:00 PM. Source: MN Meat Raffle Map, vfwroseville.org"
+  },
+  {
+    "name": "B-Dale Club",
+    "city": "Roseville",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.004326,
+    "lng": -93.125805,
+    "note": "Source: MN Meat Raffle Map, b-dale.com"
+  },
+  {
+    "name": "Bent Brewstillery",
+    "city": "Roseville",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "6:00 PM",
+    "lat": 45.025616,
+    "lng": -93.173613,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "Rosetown American Legion",
+    "city": "Roseville",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.018544,
+    "lng": -93.129997,
+    "note": "Source: MN Meat Raffle Map, rosetownlegion.com"
+  },
+  {
+    "name": "Bailey Ray's Roadhouse",
+    "city": "Santiago",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 45.538579,
+    "lng": -93.820808,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Blue Line Sports Bar & Grill",
+    "city": "Sartell",
+    "type": "both",
+    "day": "Wednesday & Thursday",
+    "time": "7:00 PM",
+    "lat": 45.615569,
+    "lng": -94.22739,
+    "note": "Meat: Thu 5:00 PM; Horse racing: Wed 7:00 PM; Meat raffle Thu 5-7 PM; digital horse racing Wed 7-9 PM. Source: bluelinebar.com"
+  },
+  {
+    "name": "Upper Deck Sports Bar & Grill",
+    "city": "Sartell",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.680215,
+    "lng": -94.222066,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Winners Sports Bar & Grill",
+    "city": "Sartell",
+    "type": "meat",
+    "day": "Monday & Friday",
+    "time": "5:45 PM",
+    "lat": 45.615659,
+    "lng": -94.20923,
+    "note": "Times: Mon 5:45 PM, Fri 6:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 643",
+    "city": "Savage",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "4:00 PM",
+    "lat": 44.777628,
+    "lng": -93.341763,
+    "note": "meatraffles.com calendar lists Wed 4 PM and Wed 5:30 PM. Source: meatraffles.com"
+  },
+  {
+    "name": "Brookside Pub",
+    "city": "Scandia",
+    "type": "meat",
+    "day": "Thursday & Friday",
+    "time": "6:30 PM",
+    "lat": 45.254656,
+    "lng": -92.799162,
+    "note": "Times: Thu 6:30 PM, Fri 5:30 PM. Source: MN Meat Raffle Map, brooksidemn.com"
+  },
+  {
+    "name": "Rooney's Bar",
+    "city": "Sedan",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.574998,
+    "lng": -95.248498,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Shakopee Brewhall",
+    "city": "Shakopee",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 44.798555,
+    "lng": -93.525857,
+    "note": "Source: MN Meat Raffle Map, shakopeebrewhall.com"
+  },
+  {
+    "name": "Up the Creek Grill & Bar",
+    "city": "Silver Creek",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30 PM",
+    "lat": 45.315342,
+    "lng": -93.979417,
+    "note": "Source: MN Meat Raffle Map, upthecreekbar.com"
+  },
+  {
+    "name": "Bugg's Place",
+    "city": "South St. Paul",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 44.905512,
+    "lng": -93.046842,
+    "note": "Times: Fri 5:00 PM, Sat 12:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Kraus-Hartig VFW Post 6587",
+    "city": "Spring Lake Park",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.114247,
+    "lng": -93.228764,
+    "note": "Times: Fri 5:00 PM, Sat 2:00 PM; Spring Lake Park Lions. Source: MN Meat Raffle Map, vfw-6587.org, slplions.com"
+  },
+  {
+    "name": "Monte's / Hi Stakes Cafe & Bar",
+    "city": "Spring Lake Park",
+    "type": "both",
+    "day": "Thursday & Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.118258,
+    "lng": -93.262652,
+    "note": "Meat: Fri 4:00 PM, Sat 4:00 PM; Horse racing: Thu 5:00 PM, Sat; Some start times not posted; Spring Lake Park Lions: meat raffles Fri & Sat 4 PM; horse races Thu 5 PM; horse racing during Saturday bingo (5:30 PM). Older map also listed Thursday 4 PM meat raffle. Source: MN Meat Raffle Map, montesbar.com, slplions.com"
+  },
+  {
+    "name": "Sunset Grill",
+    "city": "Spring Lake Park",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "3:00 PM",
+    "lat": 45.1239,
+    "lng": -93.23641,
+    "note": "Spring Lake Park Lions: meat raffle every Wednesday 3 PM. Source: slplions.com"
+  },
+  {
+    "name": "The Unofficial",
+    "city": "St. Anthony",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 45.036534,
+    "lng": -93.226698,
+    "note": "Source: MN Meat Raffle Map, theunofficialdb.com"
+  },
+  {
+    "name": "American Legion Post 621",
+    "city": "St. Augusta",
+    "type": "meat",
+    "day": "Wednesday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.4823,
+    "lng": -94.150509,
+    "note": "Times: Wed 5:00 PM, Sun 4:00 PM. Source: MN Meat Raffle Map, staugustaamericanlegion.org"
+  },
+{
+    "name": "Club Almar",
+    "city": "St. Augusta",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.479967,
+    "lng": -94.153853,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Cowboy Jacks",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "4:30 PM",
+    "lat": 45.560762,
+    "lng": -94.158304,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "East Side VFW Post 4847",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.570398,
+    "lng": -94.143128,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Howie's Sports Bar & Grill",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.560186,
+    "lng": -94.163964,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Lincoln Depot",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "4:00 PM",
+    "lat": 45.558897,
+    "lng": -94.140478,
+    "note": "Source: MN Meat Raffle Map, lincolndepot.com"
+  },
+  {
+    "name": "MC's Dugout",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 45.561083,
+    "lng": -94.158211,
+    "note": "Friday meat raffle 5:30-8 PM. Source: mcsdugout.com"
+  },
+  {
+    "name": "MT's on 8th",
+    "city": "St. Cloud",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.564806,
+    "lng": -94.18216,
+    "note": "Source: MN Meat Raffle Map, mtson8th.com"
+  },
+  {
+    "name": "Tasty Pizza Bar & Bowl",
+    "city": "St. Francis",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "1:00 PM",
+    "lat": 45.386087,
+    "lng": -93.345443,
+    "note": "Source: meatraffles.com"
+  },
+  {
+    "name": "St. Louis Park American Legion Post 282",
+    "city": "St. Louis Park",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.938613,
+    "lng": -93.362588,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Ditto's Bar",
+    "city": "St. Michael",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 45.209923,
+    "lng": -93.665712,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Liberty Restaurant & Bar",
+    "city": "St. Michael",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 45.209957,
+    "lng": -93.663671,
+    "note": "Source: MN Meat Raffle Map, libertyrestaurantbar.com"
+  },
+  {
+    "name": "Bay Street Grill",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "5:00 PM",
+    "lat": 44.927072,
+    "lng": -93.130881,
+    "note": "Source: MN Meat Raffle Map, baystreetgrillandpub.com"
+  },
+  {
+    "name": "Burning Brothers Brewing",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 44.958854,
+    "lng": -93.174279,
+    "note": "Source: MN Meat Raffle Map, burnbrosbrew.com"
+  },
+  {
+    "name": "Dark Horse Bar & Eatery",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "1:00 PM",
+    "lat": 44.950974,
+    "lng": -93.088081,
+    "note": "Source: MN Meat Raffle Map, darkhorsebarandeatery.com"
+  },
+  {
+    "name": "Dual Citizen Brewing",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 44.96311,
+    "lng": -93.1978,
+    "note": "Source: dcbc.com"
+  },
+  {
+    "name": "Gabe's By The Park",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Thursday & Friday",
+    "time": "4:00 PM",
+    "lat": 44.970971,
+    "lng": -93.147135,
+    "note": "Times: Thu 4:00 PM, Fri 5:00 PM. Source: MN Meat Raffle Map, gabesmn.com"
+  },
+  {
+    "name": "Mama T's Castle Tap",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "1:00 PM",
+    "lat": 45.016342,
+    "lng": -93.105488,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Obb's Sports Bar & Grill",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Monday",
+    "time": "5:30 PM",
+    "lat": 44.948881,
+    "lng": -93.043126,
+    "note": "Source: MN Meat Raffle Map, obbsbar.com"
+  },
+  {
+    "name": "Station 280",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30 PM",
+    "lat": 44.98703,
+    "lng": -93.206225,
+    "note": "Source: MN Meat Raffle Map, station280.com"
+  },
+  {
+    "name": "The Cherry Pit",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Tuesday & Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 44.963428,
+    "lng": -93.025552,
+    "note": "Times: Tue 5:00 PM, Fri 5:00 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, cherrypitbar.com"
+  },
+  {
+    "name": "The Fireside Lounge",
+    "city": "St. Paul",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:00 PM",
+    "lat": 44.907234,
+    "lng": -93.080245,
+    "note": "Source: MN Meat Raffle Map, fireside-lounge.com"
+  },
+  {
+    "name": "Richard Dingle American Legion Post 98",
+    "city": "St. Paul Park",
+    "type": "both",
+    "day": "Wednesday & Friday",
+    "time": "5:30 PM",
+    "lat": 44.847825,
+    "lng": -92.997542,
+    "note": "Meat: Fri 5:00 PM; Horse racing: Wed 5:30 PM; Friday meat raffle 5 PM; virtual racing Wednesdays 5:30 PM. Source: richarddinglepost98.com"
+  },
+  {
+    "name": "Red Men Club",
+    "city": "St. Peter",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.323487,
+    "lng": -93.959914,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Stacy Sports Grill",
+    "city": "Stacy",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "5:00 PM",
+    "lat": 45.396299,
+    "lng": -92.984208,
+    "note": "Times: Fri 5:00 PM, Sun 1:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Franny's Bar & Grill",
+    "city": "Starbuck",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.612493,
+    "lng": -95.530857,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Water's Edge",
+    "city": "Starbuck",
+    "type": "both",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 45.615743,
+    "lng": -95.53104,
+    "note": "Meat: Thu 6:00 PM; Horse racing: Thu 6:00 PM; Animal races (pull-tab horse/duck/pig races) & meat raffle every Thursday 6 PM; hosted by Starbuck Fire Dept & Auxiliary. Source: allevents.in"
+  },
+  {
+    "name": "Eagles in Stillwater",
+    "city": "Stillwater",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.036566,
+    "lng": -92.818199,
+    "note": "Source: MN Meat Raffle Map, stillwatereagles94.com"
+  },
+  {
+    "name": "Village Pump Saloon",
+    "city": "Tamarack",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3:00 PM",
+    "lat": 46.644551,
+    "lng": -93.127936,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "American Legion Post 109",
+    "city": "Two Harbors",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 47.019458,
+    "lng": -91.671748,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Billy's Corner Bar & Grill",
+    "city": "Vergas",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 46.657051,
+    "lng": -95.804814,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Loonies Pub & Campground",
+    "city": "Vergas",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "6:00 PM",
+    "lat": 46.643517,
+    "lng": -95.82808,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "VFW Post 5462",
+    "city": "Waconia",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 44.849124,
+    "lng": -93.788558,
+    "note": "Source: MN Meat Raffle Map, waconiavfw.com"
+  },
+{
+    "name": "Wadena Elks Lodge #2386",
+    "city": "Wadena",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.447523,
+    "lng": -95.131502,
+    "note": "Friday meat raffle 6 PM followed by bar bingo (Wadena Pioneer Journal ad, Dec 2019; may be outdated). Source: local.wadenapj.com"
+  },
+  {
+    "name": "Mugg's of Mille Lacs",
+    "city": "Wahkon",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 46.117266,
+    "lng": -93.520531,
+    "note": "Source: MN Meat Raffle Map, muggsofmillelacs.com"
+  },
+  {
+    "name": "Friends Bar & Restaurant",
+    "city": "Waite Park",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:00 PM",
+    "lat": 45.548756,
+    "lng": -94.21795,
+    "note": "Source: MN Meat Raffle Map, friendsbarmn.com"
+  },
+  {
+    "name": "H R Pesty's Saloon & Eatery",
+    "city": "Waite Park",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 45.558679,
+    "lng": -94.221222,
+    "note": "Source: MN Meat Raffle Map, hrpestys.com"
+  },
+  {
+    "name": "Ultimate Sports Bar & Grill",
+    "city": "Waite Park",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 45.553741,
+    "lng": -94.230927,
+    "note": "Source: MN Meat Raffle Map, ultimatesportsbargrill.com"
+  },
+  {
+    "name": "Charlie's Up North",
+    "city": "Walker",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 47.053658,
+    "lng": -94.542897,
+    "note": "Source: MN Meat Raffle Map, charliesupnorth.com"
+  },
+  {
+    "name": "Lucky Moose Bar & Grill",
+    "city": "Walker",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "lat": 47.090842,
+    "lng": -94.571682,
+    "note": "Source: MN Meat Raffle Map, luckymoosebargrill.com"
+  },
+  {
+    "name": "Spencer-Ross American Legion Post #134",
+    "city": "Walker",
+    "type": "meat",
+    "day": "Friday & Sunday",
+    "time": "6:00 PM",
+    "lat": 47.102351,
+    "lng": -94.581368,
+    "note": "Times: Fri 6:00 PM, Sun 3:30 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "JB's Tavern",
+    "city": "Wanamingo",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30 PM",
+    "lat": 44.304633,
+    "lng": -92.791215,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Riverside Bar & Restaurant",
+    "city": "Watertown",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6:00 PM",
+    "lat": 44.962927,
+    "lng": -93.847451,
+    "note": "Source: MN Meat Raffle Map, riversidebarmn.com"
+  },
+  {
+    "name": "Bullheads Bar & Grill",
+    "city": "Waterville",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30 PM",
+    "lat": 44.21866,
+    "lng": -93.566481,
+    "note": "Source: MN Meat Raffle Map, bullheadsbarandgrill.com"
+  },
+  {
+    "name": "Waverly Municipal Liquor Store",
+    "city": "Waverly",
+    "type": "meat",
+    "day": "Thursday & Sunday",
+    "time": "6:00 PM",
+    "lat": 45.065357,
+    "lng": -93.970918,
+    "note": "Times: Thu 6:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map, waverlymn.org"
+  },
+  {
+    "name": "Wayzata American Legion Post 118",
+    "city": "Wayzata",
+    "type": "meat",
+    "day": "Wednesday & Sunday",
+    "time": "6:00 PM",
+    "lat": 44.971638,
+    "lng": -93.505405,
+    "note": "Times: Wed 6:00 PM, Sun 3:00 PM. Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "West Concord Municipal Liquor Store",
+    "city": "West Concord",
+    "type": "meat",
+    "day": "Friday",
+    "time": "7:00 PM",
+    "lat": 44.151928,
+    "lng": -92.898644,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Gallagher's Bar & Grill",
+    "city": "West St. Paul",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.919308,
+    "lng": -93.09735,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Carbone's Pizzeria & Pub",
+    "city": "White Bear Lake",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "5:00 PM",
+    "lat": 45.078127,
+    "lng": -93.043314,
+    "note": "Source: MN Meat Raffle Map, carboneswhitebearlake.com"
+  },
+  {
+    "name": "Keep Zimmer VFW Post 1782",
+    "city": "White Bear Lake",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.077184,
+    "lng": -93.016268,
+    "note": "Times: Wed 5:00 PM, Fri 5:00 PM, Sat 4:00 PM. Source: MN Meat Raffle Map, vfwpost1782.org"
+  },
+  {
+    "name": "Hei N Low",
+    "city": "Winona",
+    "type": "meat",
+    "day": "Monday",
+    "time": "4:00 PM",
+    "lat": 44.04466,
+    "lng": -91.62563,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Tanker Bay Sports Bar",
+    "city": "Winthrop",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.540498,
+    "lng": -94.363358,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Cornerstone Pub & Prime",
+    "city": "Wyoming",
+    "type": "meat",
+    "day": "Thursday & Friday",
+    "time": "4:30 PM",
+    "lat": 45.336658,
+    "lng": -92.998175,
+    "note": "Source: MN Meat Raffle Map, cornerstonepubandprime.com"
+  },
+  {
+    "name": "Smokey's Pub N' Grill",
+    "city": "Wyoming",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "5:00 PM",
+    "lat": 45.306724,
+    "lng": -93.155668,
+    "note": "Times: Fri 5:00 PM, Sat 4:00 PM. Source: MN Meat Raffle Map, smokeyspubngrill.net"
+  },
+  {
+    "name": "Splitrocks Entertainment Center",
+    "city": "Wyoming",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30 PM",
+    "lat": 45.339733,
+    "lng": -93.002743,
+    "note": "Source: MN Meat Raffle Map, splitrocksmn.com"
+  },
+  {
+    "name": "Zimmerman Bar and Grill",
+    "city": "Zimmerman",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "lat": 45.442854,
+    "lng": -93.600957,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "Stary-Yerka VFW Post #5727",
+    "city": "Zumbrota",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:00 PM",
+    "lat": 44.296064,
+    "lng": -92.668186,
+    "note": "Source: MN Meat Raffle Map"
+  },
+  {
+    "name": "The Guilty Goose",
+    "city": "Zumbrota",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3:00 PM",
+    "lat": 44.294803,
+    "lng": -92.668975,
+    "note": "Source: MN Meat Raffle Map"
+  }
+]
