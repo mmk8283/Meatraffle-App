@@ -170,9 +170,9 @@ function render() {
     const isHorse = ev.type === 'horse' || ev.type === 'both';
     const icon = L.divIcon({
       className: 'custom-pin',
-      html: `<div style="background:${isHorse ? '#0a0' : '#c00'}; width:18px; height:18px; border-radius:50%; border:2px solid #fff; box-shadow:0 1px 3px rgba(0,0,0,0.5);"></div>`,
-      iconSize: [18, 18],
-      iconAnchor: [9, 9]
+      html: `<div style="font-size:22px; line-height:1; text-shadow: 0 1px 2px rgba(0,0,0,0.6);">${isHorse ? '🏇' : '🥩'}</div>`,
+      iconSize: [22, 22],
+      iconAnchor: [11, 11]
     });
 
     const marker = L.marker([ev.lat, ev.lng], { icon }).addTo(map)
