@@ -75,6 +75,7 @@ header .tag { color: #aaa; font-size: 0.75rem; }
 <script>
 let events = [];
 let markers = {};
+let filterByBounds = false;
 
 async function loadData() {
   try {
@@ -137,7 +138,7 @@ function render() {
       }
     }
 
-    const inBounds = bounds.contains([ev.lat, ev.lng]);
+    const inBounds = !filterByBounds || bounds.contains([ev.lat, ev.lng]);
 
     if (matchType && matchSearch && matchDate && inBounds) {
       matched.push({ ev, i });
@@ -178,8 +179,8 @@ document.getElementById('typeFilter').addEventListener('change', render);
 document.getElementById('dateStart').addEventListener('change', render);
 document.getElementById('dateEnd').addEventListener('change', render);
 
-map.on('moveend', render);
-map.on('zoomend', render);
+map.on('moveend', () => { filterByBounds = true; render(); });
+map.on('zoomend', () => { filterByBounds = true; render(); });
 
 loadData();
 
