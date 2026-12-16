@@ -177,13 +177,14 @@ function render() {
 
     const marker = L.marker([ev.lat, ev.lng], { icon }).addTo(map)
       .bindPopup(`
-        <div style="color:#111; font-size:14px; min-width:160px;">
+        <div style="color:#111; font-size:14px; min-width:180px;">
           <b>${ev.name}</b><br>
           ${ev.city}<br>
           <b>${ev.day} ${ev.time}</b><br>
-          <span style="color:#555; font-size:12px;">${ev.note || ''}</span>
+          <span style="color:#555; font-size:12px;">${ev.note || ''}</span><br>
+          <button onclick="editEvent(${i})" style="margin-top:8px; background:#c00; color:#fff; border:none; padding:4px 10px; border-radius:4px; cursor:pointer; font-size:12px;">✏️ Suggest Edit</button>
         </div>
-      `, { maxWidth: 250 });
+      `, { maxWidth: 280 });
     markers[i] = marker;
   });
 
@@ -222,6 +223,31 @@ function updateTimeTooltips() {
     }
   });
 }
+
+window.editEvent = function(index) {
+  const ev = events[index];
+  if (!ev) return;
+
+  const message = prompt(
+    `Suggest an edit for ${ev.name} (${ev.city})\n\n` +
+    `Current: ${ev.day} at ${ev.time}\n\n` +
+    `Describe the change (e.g. "Change time to 6:30 PM" or "Add Saturday"):`,
+    ""
+  );
+
+  if (message && message.trim()) {
+    const title = encodeURIComponent(`Edit: ${ev.name} (${ev.city})`);
+    const body = encodeURIComponent(
+      `**Bar:** ${ev.name}\n` +
+      `**City:** ${ev.city}\n` +
+      `**Current:** ${ev.day} ${ev.time}\n\n` +
+      `**Suggested change:**\n${message.trim()}\n\n` +
+      `---\nSubmitted via the map app.`
+    );
+    const url = `https://github.com/mmk8283/Meatraffle-App/issues/new?title=${title}&body=${body}`;
+    window.open(url, '_blank');
+  }
+};
 
 loadData();
 
