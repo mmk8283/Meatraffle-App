@@ -190,15 +190,11 @@ function render() {
           <b>${ev.day} ${ev.time}</b><br>
           <span style="color:#555; font-size:12px;">${ev.note || ''}</span>
         </div>
-      `, { maxWidth: 250 })
-      .bindTooltip(ev.time || '', {
-        permanent: true,
-        direction: 'top',
-        className: 'time-tooltip',
-        offset: [0, -8]
-      });
+      `, { maxWidth: 250 });
     markers[i] = marker;
   });
+
+  updateTimeTooltips();
 }
 
 document.getElementById('search').addEventListener('input', render);
@@ -214,12 +210,23 @@ map.on('zoomend', () => {
 });
 
 function updateTimeTooltips() {
-  const show = map.getZoom() >= 11;
+  const show = map.getZoom() >= 10; // roughly 50-mile view
   Object.values(markers).forEach(m => {
-    const tip = m.getTooltip();
-    if (tip) {
-      if (show) m.openTooltip();
-      else m.closeTooltip();
+    if (show) {
+      if (!m.getTooltip()) {
+        const ll = m.getLatLng();
+        const ev = events.find(e => Math.abs(e.lat - ll.lat) < 0.0001 && Math.abs(e.lng - ll.lng) < 0.0001);
+        if (ev && ev.time) {
+          m.bindTooltip(ev.time, {
+            permanent: true,
+            direction: 'top',
+            className: 'time-tooltip',
+            offset: [0, -8]
+          }).openTooltip();
+        }
+      }
+    } else {
+      if (m.getTooltip()) m.unbindTooltip();
     }
   });
 }
