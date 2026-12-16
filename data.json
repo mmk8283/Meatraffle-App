@@ -1,5 +1,15 @@
 [
   {
+    "name": "Jack n' Jims",
+    "city": "Duelm",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00 PM",
+    "lat": 45.572263,
+    "lng": -93.93375,
+    "note": "Get there before Jim"
+  },
+  {
     "name": "Aitkin VFW Post #1727",
     "city": "Aitkin",
     "type": "meat",
