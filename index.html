@@ -16,21 +16,18 @@
   body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #111; color: #eee; }
   header { background: #1a1a1a; padding: 0.8rem 1rem; border-bottom: 3px solid #c00; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
   header h1 { margin: 0; font-size: 1.2rem; }
-  header .tag { color: #aaa; font-size: 0.75rem; }
   #app { display: flex; height: calc(100vh - 60px); }
   #sidebar { width: 380px; background: #1e1e1e; overflow-y: auto; border-right: 1px solid #333; padding: 0.8rem; flex-shrink: 0; }
-  #map { flex: 1; min-height: 300px; }
+  #map { flex: 1; min-height: 300px; border: 2px solid #333; border-radius: 8px; margin: 0.5rem; overflow: hidden; }
   .filters { margin-bottom: 0.8rem; }
   .filters input, .filters select, .filters button { width: 100%; padding: 0.55rem; margin-bottom: 0.45rem; background: #2a2a2a; border: 1px solid #444; color: #fff; border-radius: 4px; font-size: 0.95rem; }
   .filters button { background: #c00; border-color: #a00; cursor: pointer; font-weight: 600; }
   .filters button:hover { background: #e00; }
-  .filters button:disabled { background: #444; cursor: default; }
   .event-card { background: #252525; border-radius: 8px; padding: 0.8rem; margin-bottom: 0.6rem; cursor: pointer; border-left: 4px solid #c00; }
   .event-card:hover { background: #2e2e2e; }
   .event-card.horse { border-left-color: #0a0; }
   .event-card h3 { margin: 0 0 0.25rem; font-size: 0.95rem; }
   .event-card .meta { color: #aaa; font-size: 0.8rem; }
-  .distance { color: #0f0; font-weight: 600; }
   .badge { display: inline-block; background: #c00; color: #fff; font-size: 0.65rem; padding: 2px 5px; border-radius: 3px; margin-right: 4px; }
   .badge.horse { background: #0a0; }
   .leaflet-popup-content { color: #111; }
@@ -52,20 +49,15 @@
   @media (max-width: 768px) {
     header { padding: 0.6rem 0.8rem; }
     header h1 { font-size: 1.05rem; }
-    header .tag, header div:last-child { font-size: 0.7rem; }
     #app { flex-direction: column; height: auto; min-height: calc(100vh - 50px); }
     #sidebar { width: 100%; max-height: 50vh; border-right: none; border-bottom: 1px solid #333; }
-    #map { flex: 1; height: 50vh; min-height: 40vh; }
+    #map { flex: 1; height: 50vh; min-height: 40vh; margin: 0.3rem; }
   }
 </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1>🥩 MN Meat Raffle & Horse Race Finder</h1>
-    <div class="tag">Statewide • Data from mnbarbingo.com + manual additions</div>
-  </div>
-  <div style="font-size:0.85rem;color:#aaa;">Central Minnesota</div>
+  <h1>🥩 MN Meat Raffle & Horse Race Finder</h1>
 </header>
 <div id="app">
   <div id="sidebar">
@@ -74,7 +66,6 @@
         <input type="date" id="dateStart" title="Start date" style="flex:1;">
         <input type="date" id="dateEnd" title="End date" style="flex:1;">
       </div>
-      <input type="text" id="search" placeholder="Search bar or notes...">
       <select id="typeFilter">
         <option value="all">All Events</option>
         <option value="meat">Meat Raffles</option>
@@ -87,7 +78,7 @@
     </div>
     <div id="list"></div>
     <div class="note">
-      Pan/zoom the map to filter by area. Data loads from data.json.
+      Pan/zoom the map to filter by area.
     </div>
   </div>
   <div id="map"></div>
@@ -119,7 +110,6 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 }).addTo(map);
 
 function render() {
-  const q = document.getElementById('search').value.toLowerCase().trim();
   const type = document.getElementById('typeFilter').value;
   const dateStart = document.getElementById('dateStart').value;
   const dateEnd = document.getElementById('dateEnd').value;
@@ -133,11 +123,6 @@ function render() {
 
   events.forEach((ev, i) => {
     const matchType = type === 'all' || ev.type === type || (ev.type === 'both' && (type === 'meat' || type === 'horse'));
-    const matchSearch = !q || 
-      ev.name.toLowerCase().includes(q) || 
-      ev.city.toLowerCase().includes(q) || 
-      ev.note.toLowerCase().includes(q) ||
-      ev.day.toLowerCase().includes(q);
     
     let matchDate = true;
     if (dateStart || dateEnd) {
@@ -161,7 +146,7 @@ function render() {
 
     const inBounds = !filterByBounds || bounds.contains([ev.lat, ev.lng]);
 
-    if (matchType && matchSearch && matchDate && inBounds) {
+    if (matchType && matchDate && inBounds) {
       matched.push({ ev, i });
     }
   });
@@ -182,7 +167,15 @@ function render() {
     };
     document.getElementById('list').appendChild(card);
 
-    const marker = L.marker([ev.lat, ev.lng]).addTo(map)
+    const isHorse = ev.type === 'horse' || ev.type === 'both';
+    const icon = L.divIcon({
+      className: 'custom-pin',
+      html: `<div style="background:${isHorse ? '#0a0' : '#c00'}; width:18px; height:18px; border-radius:50%; border:2px solid #fff; box-shadow:0 1px 3px rgba(0,0,0,0.5);"></div>`,
+      iconSize: [18, 18],
+      iconAnchor: [9, 9]
+    });
+
+    const marker = L.marker([ev.lat, ev.lng], { icon }).addTo(map)
       .bindPopup(`
         <div style="color:#111; font-size:14px; min-width:160px;">
           <b>${ev.name}</b><br>
@@ -197,7 +190,6 @@ function render() {
   updateTimeTooltips();
 }
 
-document.getElementById('search').addEventListener('input', render);
 document.getElementById('typeFilter').addEventListener('change', render);
 document.getElementById('dateStart').addEventListener('change', render);
 document.getElementById('dateEnd').addEventListener('change', render);
@@ -210,7 +202,7 @@ map.on('zoomend', () => {
 });
 
 function updateTimeTooltips() {
-  const show = map.getZoom() >= 10; // roughly 50-mile view
+  const show = map.getZoom() >= 10;
   Object.values(markers).forEach(m => {
     if (show) {
       if (!m.getTooltip()) {
