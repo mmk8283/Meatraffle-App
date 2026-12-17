@@ -2981,6 +2981,7 @@
   },
   {
     "name": "Bailey Ray's Roadhouse",
+    "closed": true
     "city": "Santiago",
     "type": "meat",
     "day": "Sunday",
