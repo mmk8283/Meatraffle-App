@@ -32,13 +32,11 @@
   .filters input, .filters select, .filters button { width: 100%; padding: 0.55rem; margin-bottom: 0.45rem; background: #2a2a2a; border: 1px solid #444; color: #fff; border-radius: 4px; font-size: 0.95rem; }
   .filters button { background: #c00; border-color: #a00; cursor: pointer; font-weight: 600; }
   .filters button:hover { background: #e00; }
-  .filters button:disabled { background: #444; cursor: default; }
   .event-card { background: #252525; border-radius: 8px; padding: 0.8rem; margin-bottom: 0.6rem; cursor: pointer; border-left: 4px solid #c00; }
   .event-card:hover { background: #2e2e2e; }
   .event-card.horse { border-left-color: #0a0; }
   .event-card h3 { margin: 0 0 0.25rem; font-size: 0.95rem; }
   .event-card .meta { color: #aaa; font-size: 0.8rem; }
-  .distance { color: #0f0; font-weight: 600; }
   .badge { display: inline-block; background: #c00; color: #fff; font-size: 0.65rem; padding: 2px 5px; border-radius: 3px; margin-right: 4px; }
   .badge.horse { background: #0a0; }
   .leaflet-popup-content { color: #111; }
@@ -60,10 +58,9 @@
   @media (max-width: 768px) {
     header { padding: 0.6rem 0.8rem; }
     header h1 { font-size: 1.05rem; }
-    header .tag, header div:last-child { font-size: 0.7rem; }
     #app { flex-direction: column; height: auto; min-height: calc(100vh - 50px); }
     #sidebar { width: 100%; max-height: 50vh; border-right: none; border-bottom: 1px solid #333; }
-    #map { flex: 1; height: 50vh; min-height: 40vh; }
+    #map { flex: 1; height: 50vh; min-height: 40vh; margin: 0.3rem; }
   }
 </style>
 </head>
@@ -96,13 +93,13 @@
     </div>
     <div id="list"></div>
     <div class="note">
-      Pan/zoom the map to filter by area. Data is sample — a full version would pull from bar Facebook pages 4× daily. Add to your home screen for an app-like experience.
+      Pan/zoom the map to filter by area.
     </div>
   </div>
   <div id="map"></div>
 </div>
 <div id="sponsorBanner" style="position:fixed; bottom:0; left:0; right:0; background:#1a1a1a; border-top:1px solid #333; padding:0.55rem 0.8rem; display:flex; align-items:center; justify-content:center; gap:0.7rem; z-index:1000; font-size:0.85rem;">
-  <a id="sponsorLink" href="https://www.facebook.com" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.7rem;">
+  <a id="sponsorLink" href="#" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.7rem;">
     <img id="sponsorLogo" src="hilltop-logo.jpg" alt="Sponsor" style="height:42px; border-radius:3px;">
     <span id="sponsorText"><strong>Hilltop Bar & Lounge</strong> — Weeknight drink specials 5pm-Close</span>
   </a>
@@ -114,19 +111,19 @@ const sponsors = [
     logo: 'hilltop-logo.jpg',
     name: 'Hilltop Bar & Lounge',
     text: 'Weeknight drink specials 5pm-Close',
-    link: 'https://www.aa.org'
+    link: 'https://www.aa.org'   // change this to their real site
   },
   {
     logo: 'lodge-logo.jpg',
     name: 'The Lodge',
     text: 'Sunday gameday drink specials',
-    link: 'https://www.aa.org'
+    link: 'https://www.aa.org'  // change this
   },
   {
     logo: 'daves-logo.jpg',
     name: "Dave's Shop",
     text: 'Friday nights with Booger',
-    link: 'https://www.aa.org'
+    link: 'https://www.aa.org'    // change this
   }
 ];
 
@@ -138,10 +135,9 @@ function rotateSponsor() {
   document.getElementById('sponsorLink').href = s.link;
   sponsorIndex = (sponsorIndex + 1) % sponsors.length;
 }
-setInterval(rotateSponsor, 5000); // rotate every 5 seconds
-</script>
+setInterval(rotateSponsor, 5000);
+rotateSponsor(); // show first one immediately
 
-<script>
 let events = [];
 let markers = {};
 let filterByBounds = false;
@@ -154,12 +150,9 @@ async function loadData() {
     events = events.filter(ev => !ev.closed);
     render();
     document.getElementById('lastUpdated').textContent = 'Last updated: Dec 16, 2026';
-    // Fit map to all pins on first load so statewide is visible
-    if (events.length > 0) {
+    if (events.length > 0 && Object.keys(markers).length > 0) {
       const group = L.featureGroup(Object.values(markers));
-      if (Object.keys(markers).length > 0) {
-        map.fitBounds(group.getBounds().pad(0.1));
-      }
+      map.fitBounds(group.getBounds().pad(0.1));
     }
   } catch (e) {
     console.error('Failed to load data.json', e);
@@ -171,28 +164,6 @@ const map = L.map('map').setView([46.0, -94.5], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap'
 }).addTo(map);
-
-function haversine(lat1, lon1, lat2, lon2) {
-  const R = 3958.8; // miles
-  const dLat = (lat2 - lat1) * Math.PI / 180;
-  const dLon = (lon2 - lon1) * Math.PI / 180;
-  const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
-            Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
-            Math.sin(dLon/2) * Math.sin(dLon/2);
-  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
-  return R * c;
-}
-
-function getNextDate(dayStr) {
-  const days = {Sunday:0,Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
-  const today = new Date();
-  // Take first day mentioned
-  const firstDay = dayStr.split(/[\s&,]+/)[0];
-  const target = days[firstDay] ?? today.getDay();
-  let d = new Date(today);
-  while (d.getDay() !== target) d.setDate(d.getDate()+1);
-  return d.toISOString().split('T')[0];
-}
 
 function render() {
   const type = document.getElementById('typeFilter').value;
@@ -237,7 +208,7 @@ function render() {
       }
     }
 
-    const inBounds = bounds.contains([ev.lat, ev.lng]);
+    const inBounds = !filterByBounds || bounds.contains([ev.lat, ev.lng]);
 
     if (matchType && matchDate && matchToday && inBounds) {
       matched.push({ ev, i });
@@ -275,7 +246,7 @@ function render() {
           ${ev.city}<br>
           <b>${ev.day} ${ev.time}</b><br>
           <span style="color:#555; font-size:12px;">${ev.note || ''}</span><br>
-          <button onclick="openForm('${ev.name.replace(/'/g, "\\'")}', '${ev.city.replace(/'/g, "\\'")}', '${ev.day}', '${ev.time}')" style="margin-top:8px; background:#c00; color:#fff; border:none; padding:4px 10px; border-radius:4px; cursor:pointer; font-size:12px;">✏️ Suggest Edit</button>
+          <button onclick="openForm('${ev.name.replace(/'/g, "\\'")}', '${ev.city.replace(/'/g, "\\'")}')" style="margin-top:8px; background:#c00; color:#fff; border:none; padding:4px 10px; border-radius:4px; cursor:pointer; font-size:12px;">✏️ Suggest Edit</button>
         </div>
       `, { maxWidth: 280 });
     markers[i] = marker;
@@ -284,6 +255,9 @@ function render() {
   updateTimeTooltips();
 }
 
+document.getElementById('typeFilter').addEventListener('change', render);
+document.getElementById('dateStart').addEventListener('change', render);
+document.getElementById('dateEnd').addEventListener('change', render);
 
 document.getElementById('todayBtn').addEventListener('click', () => {
   todayOnly = !todayOnly;
@@ -293,17 +267,6 @@ document.getElementById('todayBtn').addEventListener('click', () => {
   render();
 });
 
-function updateLastUpdated() {
-  const el = document.getElementById('lastUpdated');
-  if (el) {
-    // Use a fixed date or the most recent from notes if available
-    el.textContent = 'Last updated: Dec 16, 2026';
-  }
-}
-document.getElementById('dateStart').addEventListener('change', render);
-document.getElementById('dateEnd').addEventListener('change', render);
-
-// Filter by map area whenever you pan or zoom
 map.on('moveend', () => { filterByBounds = true; render(); });
 map.on('zoomend', () => { 
   filterByBounds = true; 
@@ -311,20 +274,11 @@ map.on('zoomend', () => {
   updateTimeTooltips();
 });
 
-window.openForm = function(name = '', city = '', day = '', time = '') {
-  const base = 'https://docs.google.com/forms/d/e/1FAIpQLSdlIAZuXlg6YbNqaTwgalHMUa2sfLKYasBO7dtynf2dUZz-vQ/viewform';
-  let url = base + '?usp=pp_url';
-  if (name) url += '&entry.123456789=' + encodeURIComponent(name);
-  if (city) url += '&entry.987654321=' + encodeURIComponent(city);
-  window.open(url, '_blank');
-};
-
 function updateTimeTooltips() {
   const show = map.getZoom() >= 10;
   Object.values(markers).forEach(m => {
     if (show) {
       if (!m.getTooltip()) {
-        // Find matching event by coordinates
         const ll = m.getLatLng();
         const ev = events.find(e => Math.abs(e.lat - ll.lat) < 0.0001 && Math.abs(e.lng - ll.lng) < 0.0001);
         if (ev && ev.time) {
@@ -342,15 +296,17 @@ function updateTimeTooltips() {
   });
 }
 
-// Load data then render
+window.openForm = function(name = '', city = '') {
+  const base = 'https://docs.google.com/forms/d/e/1FAIpQLSdlIAZuXlg6YbNqaTwgalHMUa2sfLKYasBO7dtynf2dUZz-vQ/viewform';
+  window.open(base, '_blank');
+};
+
 loadData();
 
-// Suggest button — update the repo URL below if needed
 document.getElementById('suggestBtn').addEventListener('click', () => {
   openForm();
 });
 
-// Fix map size on resize / orientation change (especially mobile)
 window.addEventListener('resize', () => {
   setTimeout(() => map.invalidateSize(), 100);
 });
@@ -358,4 +314,3 @@ setTimeout(() => map.invalidateSize(), 200);
 </script>
 </body>
 </html>
-                                                                                                                               
