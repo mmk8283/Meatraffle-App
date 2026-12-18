@@ -1,0 +1,17 @@
+{
+  "name": "MN Meat Raffle & Horse Race Finder",
+  "short_name": "MN Meat Raffle",
+  "description": "Find meat raffles and horse racing events at Minnesota bars.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#cc0000",
+  "icons": [
+    {
+      "src": "app-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
