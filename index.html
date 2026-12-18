@@ -94,11 +94,44 @@
   <div id="map"></div>
 </div>
 <div id="sponsorBanner" style="position:fixed; bottom:0; left:0; right:0; background:#1a1a1a; border-top:1px solid #333; padding:0.55rem 0.8rem; display:flex; align-items:center; justify-content:center; gap:0.7rem; z-index:1000; font-size:0.85rem;">
-  <a href="https://www.facebook.com" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.7rem;">
-    <img src="hilltop-logo.jpg" alt="Hilltop" style="height:42px; border-radius:3px;">
-    <span><strong>Hilltop Bar & Lounge</strong> — Weeknight drink specials 5pm-Close</span>
+  <a id="sponsorLink" href="https://www.facebook.com" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.7rem;">
+    <img id="sponsorLogo" src="hilltop-logo.jpg" alt="Sponsor" style="height:42px; border-radius:3px;">
+    <span id="sponsorText"><strong>Hilltop Bar & Lounge</strong> — Weeknight drink specials 5pm-Close</span>
   </a>
 </div>
+
+<script>
+const sponsors = [
+  {
+    logo: 'hilltop-logo.jpg',
+    name: 'Hilltop Bar & Lounge',
+    text: 'Weeknight drink specials 5pm-Close',
+    link: 'https://www.facebook.com'
+  },
+  {
+    logo: 'lodge-logo.jpg',
+    name: 'The Lodge',
+    text: 'Sunday gameday drink specials',
+    link: 'https://www.facebook.com'
+  },
+  {
+    logo: 'daves-logo.jpg',
+    name: "Dave's Shop",
+    text: 'Friday nights with Booger',
+    link: 'https://www.facebook.com'
+  }
+];
+
+let sponsorIndex = 0;
+function rotateSponsor() {
+  const s = sponsors[sponsorIndex];
+  document.getElementById('sponsorLogo').src = s.logo;
+  document.getElementById('sponsorText').innerHTML = `<strong>${s.name}</strong> — ${s.text}`;
+  document.getElementById('sponsorLink').href = s.link;
+  sponsorIndex = (sponsorIndex + 1) % sponsors.length;
+}
+setInterval(rotateSponsor, 5000); // rotate every 5 seconds
+</script>
 
 <script>
 let events = [];
