@@ -1,5 +1,15 @@
 [
   {
+    "name": "Jack & Jim's",
+    "city": "Duelm",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00PM",
+    "lat": 45.5725,
+    "lng": -93.9337,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-18"
+  },
+   {
     "name": "American Legion 49",
     "city": "Pequot Lakes",
     "type": "meat",
@@ -61,6 +71,7 @@
   },
   {
     "name": "Bailey Rays Roadhouse",
+    "closed": true,
     "city": "Santiago",
     "type": "meat",
     "day": "Sunday & Wednesday",
