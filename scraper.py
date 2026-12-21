@@ -13,6 +13,7 @@ def get_events():
     events = []
     seen = set()
 
+    # Statewide: scrape all meat raffle category pages + more locations
     urls = []
     for page in range(1, 10):
         if page == 1:
@@ -20,6 +21,7 @@ def get_events():
         else:
             urls.append(f"{BASE}/cat/meat-raffle/page/{page}/")
 
+    # Also hit a few regional pages for better coverage
     urls += [
         f"{BASE}/loc/minneapolis-st-paul-metro/",
         f"{BASE}/loc/st-cloud-brainerd-lakes-area/",
@@ -84,6 +86,7 @@ def get_events():
 
                 coords = city_coords(city)
                 if not coords:
+                    # Try to extract from page if available later; skip for now
                     continue
 
                 events.append({
@@ -105,6 +108,7 @@ def city_coords(city):
     if not city:
         return None
     c = city.lower().strip()
+    # Expanded statewide lookup (add more as needed)
     lookup = {
         "minneapolis": (44.977, -93.265),
         "st. paul": (44.953, -93.090),
@@ -181,8 +185,10 @@ def city_coords(city):
         "two harbors": (47.023, -91.671),
         "moose lake": (46.454, -92.762),
         "cloquet": (46.722, -92.459),
+        "superior": (46.720, -92.104),  # WI but close
         "red wing": (44.562, -92.534),
         "winona": (44.050, -91.639),
+        "la crosse": (43.801, -91.240),
         "austin": (43.666, -92.975),
         "albert lea": (43.648, -93.368),
         "fairmont": (43.652, -94.461),
@@ -200,7 +206,6 @@ def city_coords(city):
         "clearwater": (45.419, -94.049),
         "annandale": (45.263, -94.124),
         "st. joseph": (45.565, -94.318),
-        "duelm": (45.568, -93.939),
     }
     for k, v in lookup.items():
         if k in c:
@@ -211,6 +216,7 @@ if __name__ == "__main__":
     scraped = get_events()
     print(f"Scraped {len(scraped)} events")
 
+    # Load existing data so we can keep manual entries AND closed flags
     existing = []
     try:
         with open("data.json") as f:
@@ -218,8 +224,17 @@ if __name__ == "__main__":
     except:
         pass
 
+    # Map of closed flags by name+city
+    closed_map = {}
+    for e in existing:
+        key = f"{e.get('name','').lower()}|{e.get('city','').lower()}"
+        if e.get("closed"):
+            closed_map[key] = True
+
+    # Manual entries = anything that doesn't have the scraper note marker
     manual = [e for e in existing if "mnbarbingo.com" not in e.get("note", "")]
 
+    # Build merged list: scraped + manual (avoid duplicates by name+city)
     seen = set()
     merged = []
 
@@ -227,6 +242,9 @@ if __name__ == "__main__":
         key = f"{e.get('name','').lower()}|{e.get('city','').lower()}"
         if key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
+            # Preserve closed flag if it was set
+            if key in closed_map:
+                e["closed"] = True
             merged.append(e)
 
     with open("data.json", "w") as f:
