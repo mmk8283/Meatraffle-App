@@ -26,7 +26,7 @@
   .event-time .day { color: #c00; font-weight: 600; }
   #sponsorBanner { position: fixed; bottom: 0; left: 0; right: 0; background: #1a1a1a; border-top: 1px solid #333; padding: 0.45rem 0.8rem; display: flex; align-items: center; justify-content: center; gap: 0.6rem; z-index: 1000; font-size: 0.8rem; }
   #locateBtn { position: absolute; top: 10px; right: 10px; z-index: 1000; background: #2a2a2a; border: 1px solid #444; color: #fff; width: 36px; height: 36px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; }
-  #installBtn { position: absolute; bottom: 12px; left: 10px; z-index: 1000; background: rgba(200,0,0,0.8); border: none; color: #fff; padding: 0.25rem 0.5rem; border-radius: 14px; font-size: 0.68rem; cursor: pointer; display: none; }
+  #installBtn { position: absolute; bottom: 12px; left: 10px; z-index: 1000; background: rgba(200,0,0,0.8); border: none; color: #fff; padding: 0.25rem 0.5rem; border-radius: 14px; font-size: 0.68rem; cursor: pointer; display: block; }
 </style>
 </head>
 <body>
@@ -197,9 +197,9 @@ document.getElementById('installBtn').onclick = async () => {
     alert('To install: tap the Share button, then "Add to Home Screen"');
   }
 };
-// Show on iOS even without the event
-if (/iPhone|iPad|iPod/.test(navigator.userAgent) && !window.matchMedia('(display-mode: standalone)').matches) {
-  document.getElementById('installBtn').style.display = 'block';
+// Hide if already installed
+if (window.matchMedia('(display-mode: standalone)').matches) {
+  document.getElementById('installBtn').style.display = 'none';
 }
 </script>
 </body>
