@@ -172,13 +172,6 @@ async function loadData() {
     events = events.filter(ev => !ev.closed);
     render();
     document.getElementById('lastUpdated').textContent = 'Last updated: Dec 16, 2026';
-    // Fit map to all pins on first load so statewide is visible
-    if (events.length > 0) {
-      const group = L.featureGroup(Object.values(markers));
-      if (Object.keys(markers).length > 0) {
-        map.fitBounds(group.getBounds().pad(0.1));
-      }
-    }
   } catch (e) {
     console.error('Failed to load data.json', e);
     document.getElementById('list').innerHTML = '<div class="event-card">Could not load data. Check data.json</div>';
@@ -233,24 +226,6 @@ function render() {
     }
     
     let matchDate = true;
-    if (dateStart || dateEnd) {
-      const days = {Sunday:0,Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
-      const eventDays = ev.day.split(/[\s&,]+/).filter(d => days[d] !== undefined).map(d => days[d]);
-      if (eventDays.length === 0) eventDays.push(new Date().getDay());
-      
-      const start = dateStart ? new Date(dateStart + 'T00:00:00') : new Date();
-      const end = dateEnd ? new Date(dateEnd + 'T23:59:59') : new Date(start.getTime() + 7*24*60*60*1000);
-      
-      matchDate = false;
-      let check = new Date(start);
-      while (check <= end) {
-        if (eventDays.includes(check.getDay())) {
-          matchDate = true;
-          break;
-        }
-        check.setDate(check.getDate() + 1);
-      }
-    }
 
     const inBounds = bounds.contains([ev.lat, ev.lng]);
 
@@ -305,25 +280,6 @@ function render() {
 }
 
 
-document.getElementById('todayBtn').addEventListener('click', () => {
-  todayOnly = !todayOnly;
-  const btn = document.getElementById('todayBtn');
-  btn.textContent = todayOnly ? '📅 Showing Today Only' : '📅 Today\'s Events';
-  btn.style.background = todayOnly ? '#c00' : '#333';
-  render();
-});
-
-function updateLastUpdated() {
-  const el = document.getElementById('lastUpdated');
-  if (el) {
-    // Use a fixed date or the most recent from notes if available
-    el.textContent = 'Last updated: Dec 16, 2026';
-  }
-}
-document.getElementById('dateStart').addEventListener('change', render);
-document.getElementById('dateEnd').addEventListener('change', render);
-
-// Filter by map area whenever you pan or zoom
 map.on('moveend', () => { filterByBounds = true; render(); });
 map.on('zoomend', () => { 
   filterByBounds = true; 
