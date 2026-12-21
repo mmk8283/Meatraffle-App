@@ -76,7 +76,10 @@ function render() {
   Object.values(markers).forEach(m => map.removeLayer(m));
   markers = {};
 
+  const bounds = map.getBounds();
+
   events.forEach((ev, i) => {
+    if (!bounds.contains([ev.lat, ev.lng])) return;
     const matchType = typeFilter === 'all' || ev.type === typeFilter || (ev.type === 'both' && (typeFilter === 'meat' || typeFilter === 'horse'));
     let matchToday = true;
     if (todayOnly) {
