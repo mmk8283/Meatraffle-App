@@ -142,6 +142,28 @@ let events = [];
 let markers = {};
 let filterByBounds = false;
 let todayOnly = false;
+let typeFilter = 'all';
+
+document.getElementById('todayChip').addEventListener('click', () => {
+  todayOnly = !todayOnly;
+  document.getElementById('todayChip').classList.toggle('active', todayOnly);
+  render();
+});
+document.getElementById('meatChip').addEventListener('click', () => {
+  typeFilter = typeFilter === 'meat' ? 'all' : 'meat';
+  document.getElementById('meatChip').classList.toggle('active', typeFilter === 'meat');
+  document.getElementById('horseChip').classList.remove('active');
+  render();
+});
+document.getElementById('horseChip').addEventListener('click', () => {
+  typeFilter = typeFilter === 'horse' ? 'all' : 'horse';
+  document.getElementById('horseChip').classList.toggle('active', typeFilter === 'horse');
+  document.getElementById('meatChip').classList.remove('active');
+  render();
+});
+document.getElementById('addChip').addEventListener('click', () => {
+  openForm();
+});
 
 async function loadData() {
   try {
@@ -191,9 +213,6 @@ function getNextDate(dayStr) {
 }
 
 function render() {
-  const type = document.getElementById('typeFilter').value;
-  const dateStart = document.getElementById('dateStart').value;
-  const dateEnd = document.getElementById('dateEnd').value;
   const bounds = map.getBounds();
 
   document.getElementById('list').innerHTML = '';
@@ -203,7 +222,7 @@ function render() {
   const matched = [];
 
   events.forEach((ev, i) => {
-    const matchType = type === 'all' || ev.type === type || (ev.type === 'both' && (type === 'meat' || type === 'horse'));
+    const matchType = typeFilter === 'all' || ev.type === typeFilter || (ev.type === 'both' && (typeFilter === 'meat' || typeFilter === 'horse'));
     
     let matchToday = true;
     if (todayOnly) {
@@ -241,20 +260,25 @@ function render() {
   });
 
   matched.forEach(({ ev, i }) => {
-    const card = document.createElement('div');
-    card.className = `event-card ${ev.type.includes('horse') ? 'horse' : ''}`;
-    const badges = ev.type === 'both' ? '<span class="badge">MEAT</span><span class="badge horse">HORSE</span>' :
-                   ev.type === 'meat' ? '<span class="badge">MEAT</span>' : '<span class="badge horse">HORSE</span>';
-    card.innerHTML = `
-      <h3>${badges} ${ev.name}</h3>
-      <div class="meta">${ev.city} • ${ev.day} ${ev.time}</div>
-      <div class="meta">${ev.note}</div>
+    const row = document.createElement('div');
+    row.className = 'event-row';
+    const isHorse = ev.type === 'horse' || ev.type === 'both';
+    row.innerHTML = `
+      <div class="event-icon">${isHorse ? '🏇' : '🥩'}</div>
+      <div class="event-info">
+        <div class="name">${ev.name}</div>
+        <div class="city">${ev.city}</div>
+      </div>
+      <div class="event-time">
+        <div class="day">${(ev.day || '').split(/[\s&,]+/)[0]?.slice(0,3).toUpperCase() || ''}</div>
+        <div>${ev.time || ''}</div>
+      </div>
     `;
-    card.onclick = () => {
+    row.onclick = () => {
       map.setView([ev.lat, ev.lng], 13);
       if (markers[i]) markers[i].openPopup();
     };
-    document.getElementById('list').appendChild(card);
+    document.getElementById('list').appendChild(row);
 
     const isHorse = ev.type === 'horse' || ev.type === 'both';
     const icon = L.divIcon({
