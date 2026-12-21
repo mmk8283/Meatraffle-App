@@ -1,5 +1,555 @@
 [
   {
+    "name": "Arnie's Friendly Folks Club",
+    "city": "Shakopee",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6PM",
+    "lat": 44.798,
+    "lng": -93.527,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Broadway Pizza Eagle's Nest",
+    "city": "Robbinsdale",
+    "type": "meat",
+    "day": "Wednesday & Friday",
+    "time": "6PM",
+    "lat": 45.032,
+    "lng": -93.339,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Stone Creek Golf Course & Bar",
+    "city": "FoleyClick for More Bingo Details",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6PM",
+    "lat": 45.665,
+    "lng": -93.909,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Bailey Rays Roadhouse",
+    "city": "Santiago",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "3PM",
+    "lat": 45.548,
+    "lng": -93.918,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "152 Club",
+    "city": "Albertville",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5PM",
+    "lat": 45.238,
+    "lng": -93.654,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Greg and Lisa's Hidden Treasure",
+    "city": "EaganClick for More Bingo Details",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30PM",
+    "lat": 44.804,
+    "lng": -93.167,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "VFW 8731",
+    "city": "MonticelloClick for More Bingo Details",
+    "type": "both",
+    "day": "Sunday & Saturday",
+    "time": "3PM",
+    "lat": 45.305,
+    "lng": -93.794,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "VFW 1215",
+    "city": "Rochester",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "3PM",
+    "lat": 44.012,
+    "lng": -92.48,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Carbones Pizzeria",
+    "city": "StillwaterClick for More Bingo Details",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5PM",
+    "lat": 45.056,
+    "lng": -92.806,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Sunken Ship Brewing Company",
+    "city": "PrincetonClick for More Bingo Details",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2PM",
+    "lat": 45.57,
+    "lng": -93.582,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 85",
+    "city": "North BranchClick for More Bingo Details",
+    "type": "meat",
+    "day": "Monday & Thursday",
+    "time": "4:45PM",
+    "lat": 45.511,
+    "lng": -92.98,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Riverside Pub",
+    "city": "Aitkin",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30PM",
+    "lat": 46.533,
+    "lng": -93.709,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Green Lantern",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "6PM",
+    "lat": 46.358,
+    "lng": -94.201,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Trails Sports Bar & Grill",
+    "city": "Big LakeClick for More Bingo Details",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30PM",
+    "lat": 45.333,
+    "lng": -93.746,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Chanticlear Pizza",
+    "city": "Coon Rapids",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "7:30PM",
+    "lat": 45.12,
+    "lng": -93.287,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Majestic Oaks",
+    "city": "Ham Lake",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30PM",
+    "lat": 45.25,
+    "lng": -93.214,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Mad Jacks Sports Cafe",
+    "city": "Brooklyn ParkClick for More Bingo Details",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:30PM",
+    "lat": 45.094,
+    "lng": -93.356,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Dan Kelly's Broadway Pizza",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Friday",
+    "time": "6PM",
+    "lat": 44.977,
+    "lng": -93.265,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "The Woods",
+    "city": "Brainerd",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "6PM",
+    "lat": 46.358,
+    "lng": -94.201,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Wintergreens Golf & Grill",
+    "city": "Isanti",
+    "type": "meat",
+    "day": "Sunday & Saturday",
+    "time": "6:30PM",
+    "lat": 45.491,
+    "lng": -93.247,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Willy McCoys",
+    "city": "Ramsey",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5PM",
+    "lat": 45.261,
+    "lng": -93.45,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "VFW 9625",
+    "city": "Coon RapidsClick for more info!",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "5PM",
+    "lat": 45.12,
+    "lng": -93.287,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "VFW 494",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Friday & Saturday",
+    "time": "4PM",
+    "lat": 45.033,
+    "lng": -93.36,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "VFW 2735",
+    "city": "Isanti",
+    "type": "meat",
+    "day": "Monday & Wednesday & Friday",
+    "time": "5:30PM",
+    "lat": 45.491,
+    "lng": -93.247,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Vegas Lounge",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2:30PM",
+    "lat": 44.977,
+    "lng": -93.265,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Trappers Bar & Grill",
+    "city": "Lino Lakes",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "5:30PM",
+    "lat": 45.16,
+    "lng": -93.089,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Third Rail Bar & Grill",
+    "city": "Big Lake",
+    "type": "meat",
+    "day": "Sunday & Friday",
+    "time": "6PM",
+    "lat": 45.333,
+    "lng": -93.746,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Thirsty Bison",
+    "city": "Big LakeClick for More Bingo Details",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30PM",
+    "lat": 45.333,
+    "lng": -93.746,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Tasty Pizza",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "5PM",
+    "lat": 44.977,
+    "lng": -93.265,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Shortstop Bar & Grill",
+    "city": "Fridley",
+    "type": "both",
+    "day": "Sunday & Friday",
+    "time": "6PM",
+    "lat": 45.086,
+    "lng": -93.263,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Shortstop Bar & Grill",
+    "city": "Coon Rapids",
+    "type": "both",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "6PM",
+    "lat": 45.12,
+    "lng": -93.287,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Old Piper Inn",
+    "city": "Blaine",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30PM",
+    "lat": 45.16,
+    "lng": -93.235,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Neighbors on the Rum",
+    "city": "Princeton",
+    "type": "meat",
+    "day": "Wednesday & Friday & Saturday",
+    "time": "6:30PM",
+    "lat": 45.57,
+    "lng": -93.582,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Moose Bar & Grill",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5:30PM",
+    "lat": 44.977,
+    "lng": -93.265,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "McCarrons Pub & Grill",
+    "city": "Maplewood",
+    "type": "meat",
+    "day": "Monday & Saturday",
+    "time": "5:30PM",
+    "lat": 44.953,
+    "lng": -93.02,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Maxx Bar & Grill",
+    "city": "Ham Lake",
+    "type": "both",
+    "day": "Sunday & Friday & Saturday",
+    "time": "5PM",
+    "lat": 45.25,
+    "lng": -93.214,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Mama G's",
+    "city": "Maple Grove",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "2PM",
+    "lat": 45.072,
+    "lng": -93.455,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Kellys Korner Bar",
+    "city": "Centerville",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "6PM",
+    "lat": 45.164,
+    "lng": -93.054,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Fitz's Bar & Grill",
+    "city": "EaganClick for More Bingo Details",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "See listing",
+    "lat": 44.804,
+    "lng": -93.167,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Pizza Pub of Forest Lake",
+    "city": "Forest Lake",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "3PM",
+    "lat": 45.279,
+    "lng": -92.985,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Carbones Pizzeria & Pub",
+    "city": "White Bear Lake",
+    "type": "meat",
+    "day": "Tuesday & Friday",
+    "time": "5PM",
+    "lat": 45.084,
+    "lng": -93.01,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Blue Line Sports Bar",
+    "city": "Sartell",
+    "type": "meat",
+    "day": "Thursday",
+    "time": "5PM",
+    "lat": 45.622,
+    "lng": -94.206,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Big Louie's Bar & Grill",
+    "city": "Crystal",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "4PM",
+    "lat": 45.033,
+    "lng": -93.36,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Big Louie's Bar & Grill",
+    "city": "New Brighton",
+    "type": "meat",
+    "day": "Thursday & Saturday",
+    "time": "5:30PM",
+    "lat": 45.065,
+    "lng": -93.202,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Bayview Bar & Grill",
+    "city": "Onamia",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "6PM",
+    "lat": 46.071,
+    "lng": -93.667,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Babe's Hometown Bar",
+    "city": "Lakeville",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30PM",
+    "lat": 44.649,
+    "lng": -93.243,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Andover Lanes",
+    "city": "AndoverClick for More Bingo Details",
+    "type": "both",
+    "day": "Friday & Saturday",
+    "time": "6PM",
+    "lat": 45.233,
+    "lng": -93.291,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 643",
+    "city": "Savage",
+    "type": "meat",
+    "day": "Wednesday & Saturday",
+    "time": "5:30PM",
+    "lat": 44.779,
+    "lng": -93.336,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 627",
+    "city": "Nisswa",
+    "type": "meat",
+    "day": "Friday",
+    "time": "4:30PM",
+    "lat": 46.52,
+    "lng": -94.288,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 602",
+    "city": "Hugo",
+    "type": "both",
+    "day": "Wednesday & Friday",
+    "time": "6PM",
+    "lat": 45.16,
+    "lng": -92.993,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 49",
+    "city": "Pequot Lakes",
+    "type": "meat",
+    "day": "Tuesday",
+    "time": "5:30PM",
+    "lat": 46.603,
+    "lng": -94.311,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 303",
+    "city": "Fridley",
+    "type": "both",
+    "day": "Friday",
+    "time": "5PM",
+    "lat": 45.086,
+    "lng": -93.263,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "American Legion 178",
+    "city": "Milaca",
+    "type": "meat",
+    "day": "Saturday",
+    "time": "5:30PM",
+    "lat": 45.756,
+    "lng": -93.655,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "1029 Bar",
+    "city": "Minneapolis",
+    "type": "meat",
+    "day": "Friday",
+    "time": "5:30PM",
+    "lat": 44.977,
+    "lng": -93.265,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
+    "name": "Ridgewood Bay Resort",
+    "city": "ZimmermanClick for More Meat Raffle Details",
+    "type": "meat",
+    "day": "Wednesday",
+    "time": "6:30PM",
+    "lat": 45.443,
+    "lng": -93.59,
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+  },
+  {
     "name": "Aitkin VFW Post #1727",
     "city": "Aitkin",
     "type": "meat",
@@ -38,16 +588,6 @@
     "lat": 46.367823,
     "lng": -93.613077,
     "note": "Source: MN Meat Raffle Map, barnaclesresort.com"
-  },
-  {
-    "name": "Riverside Pub",
-    "city": "Aitkin",
-    "type": "meat",
-    "day": "Saturday",
-    "time": "4:00 PM",
-    "lat": 46.533767,
-    "lng": -93.703029,
-    "note": "Source: MN Meat Raffle Map"
   },
   {
     "name": "The Landing",
@@ -760,16 +1300,6 @@
     "note": "Source: MN Meat Raffle Map, scoopspub.com"
   },
   {
-    "name": "Shortstop Bar & Grill",
-    "city": "Coon Rapids",
-    "type": "meat",
-    "day": "Wednesday & Friday & Saturday",
-    "time": "6:00 PM",
-    "lat": 45.177218,
-    "lng": -93.277185,
-    "note": "Source: MN Meat Raffle Map, shortstopbar.com"
-  },
-  {
     "name": "The Stanchion Bar",
     "city": "Corcoran",
     "type": "meat",
@@ -1420,7 +1950,7 @@
     "note": "Source: MN Meat Raffle Map"
   },
   {
-    "name": "Bogey’s On Main",
+    "name": "Bogey\u2019s On Main",
     "city": "Hinckley",
     "type": "meat",
     "day": "Sunday",
@@ -1528,16 +2058,6 @@
     "lat": 45.486809,
     "lng": -93.245649,
     "note": "Source: meatraffles.com"
-  },
-  {
-    "name": "Wintergreens Golf & Grill",
-    "city": "Isanti",
-    "type": "meat",
-    "day": "Tuesday & Thursday & Friday & Saturday & Sunday",
-    "time": "6:30 PM",
-    "lat": 45.491713,
-    "lng": -93.240827,
-    "note": "Times: Tue 6:30 PM, Thu 6:30 PM, Fri 7:30 PM, Sat 7:30 PM, Sun 3:00 PM; Schedule from venue site. Source: MN Meat Raffle Map, wintergreensgolfandgrill.com"
   },
   {
     "name": "Beckham's Bar & Bistro",
@@ -1760,16 +2280,6 @@
     "note": "Times: Fri 5:30 PM, Sun 5:00 PM. Source: MN Meat Raffle Map, thevbyhh.com"
   },
   {
-    "name": "McCarrons Pub & Grill",
-    "city": "Maplewood",
-    "type": "meat",
-    "day": "Friday & Saturday",
-    "time": "6:00 PM",
-    "lat": 45.000646,
-    "lng": -93.105654,
-    "note": "Times: Fri 6:00 PM, Sat 1:00 PM. Source: MN Meat Raffle Map, mccarronspub.com"
-  },
-  {
     "name": "Heldt's Bar",
     "city": "Mayer",
     "type": "meat",
@@ -1950,16 +2460,6 @@
     "note": "Source: MN Meat Raffle Map, charbarmpls.com"
   },
   {
-    "name": "Dan Kelly's Broadway Pizza",
-    "city": "Minneapolis",
-    "type": "meat",
-    "day": "Friday",
-    "time": "6:00 PM",
-    "lat": 44.975642,
-    "lng": -93.268864,
-    "note": "Source: MN Meat Raffle Map, broadwaypizza.com"
-  },
-  {
     "name": "Dusty's Bar",
     "city": "Minneapolis",
     "type": "meat",
@@ -2098,16 +2598,6 @@
     "lat": 44.963427,
     "lng": -93.246904,
     "note": "Source: MN Meat Raffle Map"
-  },
-  {
-    "name": "Vegas Lounge",
-    "city": "Minneapolis",
-    "type": "meat",
-    "day": "Thursday & Saturday",
-    "time": "6:00 PM",
-    "lat": 44.994845,
-    "lng": -93.248937,
-    "note": "Times: Thu 6:00 PM, Sat 3:00 PM. Source: MN Meat Raffle Map, vegasloungemn.com, hacksmeats.com"
   },
   {
     "name": "Whitey's Old Town Saloon",
@@ -2270,7 +2760,7 @@
     "note": "Source: MN Meat Raffle Map"
   },
   {
-    "name": "Czech’ers Sports Bar",
+    "name": "Czech\u2019ers Sports Bar",
     "city": "New Prague",
     "type": "meat",
     "day": "Saturday",
@@ -2450,16 +2940,6 @@
     "note": "Source: MN Meat Raffle Map"
   },
   {
-    "name": "BayView Bar & Grill",
-    "city": "Onamia",
-    "type": "meat",
-    "day": "Saturday",
-    "time": "6:00 PM",
-    "lat": 46.118995,
-    "lng": -93.603391,
-    "note": "Source: MN Meat Raffle Map, bayviewbarandgrill.net"
-  },
-  {
     "name": "Tilly's Bar and Grill",
     "city": "Oronoco",
     "type": "meat",
@@ -2610,7 +3090,7 @@
     "note": "Source: MN Meat Raffle Map, billysrestaurantbreezy.com"
   },
   {
-    "name": "Commander Bar & JJ’s Pub",
+    "name": "Commander Bar & JJ\u2019s Pub",
     "city": "Pequot Lakes",
     "type": "meat",
     "day": "Friday",
@@ -2758,16 +3238,6 @@
     "lat": 45.583542,
     "lng": -93.56029,
     "note": "Meat: Mon; Horse racing: Thu 6:00 PM; Start time for Monday not posted. Source: moonshinebarandgrillmn.com"
-  },
-  {
-    "name": "Neighbors on the Rum",
-    "city": "Princeton",
-    "type": "both",
-    "day": "Friday",
-    "time": "6:30 PM",
-    "lat": 45.576102,
-    "lng": -93.580363,
-    "note": "Meat: Fri 6:30 PM; Horse racing: Fri 6:30 PM; Meat raffle & horse racing Fridays 6:30 PM. Source: neighborsbarandgrill.com"
   },
   {
     "name": "Shooters",
