@@ -10,6 +10,16 @@
     "note": "Times: Wed 5:30 PM, Fri 5:00 PM. Source: MN Meat Raffle Map"
   },
   {
+    "name": "Jack & Jim's",
+    "city": "Duelm",
+    "type": "meat",
+    "day": "Sunday",
+    "time": "2:00PM",
+    "lat": 45.5725,
+    "lng": -93.9337,
+    "note": "Say Hi to Jim for me"
+  },
+  {
     "name": "American Legion Post 86",
     "city": "Aitkin",
     "type": "meat",
@@ -3051,6 +3061,7 @@
   },
   {
     "name": "Bailey Ray's Roadhouse",
+    "closed": true,
     "city": "Santiago",
     "type": "meat",
     "day": "Sunday",
