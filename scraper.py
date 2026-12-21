@@ -231,20 +231,22 @@ if __name__ == "__main__":
         if e.get("closed"):
             closed_map[key] = True
 
-    # Manual entries = anything that doesn't have the scraper note marker
-    manual = [e for e in existing if "mnbarbingo.com" not in e.get("note", "")]
-
-    # Build merged list: scraped + manual (avoid duplicates by name+city)
+    # Build merged list: existing first (so we keep user's edits), then only add scraped if not already present
     seen = set()
     merged = []
 
-    for e in scraped + manual:
-        key = f"{e.get('name','').lower()}|{e.get('city','').lower()}"
+    # Start with all existing entries (preserves closed flags and manual edits)
+    for e in existing:
+        key = f"{e.get('name','').lower().strip()}|{e.get('city','').lower().strip()}"
+        if key and key not in seen and e.get("lat") and e.get("lng"):
+            seen.add(key)
+            merged.append(e)
+
+    # Only add scraped entries that aren't already in the list
+    for e in scraped:
+        key = f"{e.get('name','').lower().strip()}|{e.get('city','').lower().strip()}"
         if key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
-            # Preserve closed flag if it was set
-            if key in closed_map:
-                e["closed"] = True
             merged.append(e)
 
     with open("data.json", "w") as f:
