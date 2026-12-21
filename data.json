@@ -31,14 +31,14 @@
   },
   {
     "name": "Bailey Rays Roadhouse",
-    "closed": true,
     "city": "Santiago",
     "type": "meat",
     "day": "Sunday",
     "time": "3PM",
     "lat": 45.548,
     "lng": -93.918,
-    "note": "mnbarbingo.com \u2022 Updated 2026-12-21"
+    "note": "mnbarbingo.com \u2022 Updated 2026-12-21",
+    "closed": true
   },
   {
     "name": "152 Club",
