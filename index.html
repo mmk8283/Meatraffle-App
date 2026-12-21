@@ -25,9 +25,20 @@
   header { background: #1a1a1a; padding: 0.8rem 1rem; border-bottom: 3px solid #c00; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
   header h1 { margin: 0; font-size: 1.2rem; }
   header .tag { color: #aaa; font-size: 0.75rem; }
-  #app { display: flex; height: calc(100vh - 60px); }
-  #sidebar { width: 380px; background: #1e1e1e; overflow-y: auto; border-right: 1px solid #333; padding: 0.8rem; flex-shrink: 0; }
-  #map { flex: 1; min-height: 300px; border: 2px solid #333; border-radius: 8px; margin: 0.5rem; overflow: hidden; }
+  #app { display: flex; flex-direction: column; height: calc(100vh - 50px); }
+  #map { flex: 1; min-height: 40vh; border: none; margin: 0; }
+  #listPanel { background: #1a1a1a; border-top: 1px solid #333; max-height: 55vh; overflow-y: auto; padding: 0.6rem; }
+  .filter-chips { display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.5rem; margin-bottom: 0.4rem; }
+  .chip { background: #2a2a2a; border: 1px solid #444; color: #ddd; padding: 0.4rem 0.7rem; border-radius: 20px; font-size: 0.85rem; white-space: nowrap; cursor: pointer; }
+  .chip.active { background: #c00; border-color: #a00; color: #fff; }
+  .event-row { display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem 0; border-bottom: 1px solid #2a2a2a; cursor: pointer; }
+  .event-row:hover { background: #222; }
+  .event-icon { font-size: 1.4rem; width: 28px; text-align: center; }
+  .event-info { flex: 1; }
+  .event-info .name { font-weight: 600; font-size: 0.95rem; }
+  .event-info .city { color: #aaa; font-size: 0.8rem; }
+  .event-time { text-align: right; font-size: 0.85rem; }
+  .event-time .day { color: #c00; font-weight: 600; }
   .filters { margin-bottom: 0.8rem; }
   .filters input, .filters select, .filters button { width: 100%; padding: 0.55rem; margin-bottom: 0.45rem; background: #2a2a2a; border: 1px solid #444; color: #fff; border-radius: 4px; font-size: 0.95rem; }
   .filters button { background: #c00; border-color: #a00; cursor: pointer; font-weight: 600; }
@@ -75,31 +86,16 @@
   </div>
 </header>
 <div id="app">
-  <div id="sidebar">
-    <div class="filters">
-      <div style="display:flex; gap:0.4rem; margin-bottom:0.45rem;">
-        <input type="date" id="dateStart" title="Start date" style="flex:1;">
-        <input type="date" id="dateEnd" title="End date" style="flex:1;">
-      </div>
-      <select id="typeFilter">
-        <option value="all">All Events</option>
-        <option value="meat">Meat Raffles</option>
-        <option value="horse">Horse Racing</option>
-      </select>
-      <button id="todayBtn" style="margin-top:0.3rem; background:#333; border:1px solid #555; color:#ddd; padding:0.5rem; border-radius:6px; cursor:pointer; width:100%;">
-        📅 Today's Events
-      </button>
-      <div class="status" style="margin-top:0.3rem;">Pan/zoom the map to filter by visible area</div>
-      <button id="suggestBtn" style="margin-top:0.6rem; background:#1a1a1a; border:1px solid #444; color:#ddd; padding:0.5rem; border-radius:6px; cursor:pointer; width:100%;">
-        ➕ Suggest a Raffle
-      </button>
+  <div id="map"></div>
+  <div id="listPanel">
+    <div class="filter-chips">
+      <button class="chip" id="todayChip">Today</button>
+      <button class="chip" id="meatChip">Meat Raffles</button>
+      <button class="chip" id="horseChip">Horse Racing</button>
+      <button class="chip" id="addChip">Add New</button>
     </div>
     <div id="list"></div>
-    <div class="note">
-      Pan/zoom the map to filter by area. Data is sample — a full version would pull from bar Facebook pages 4× daily. Add to your home screen for an app-like experience.
-    </div>
   </div>
-  <div id="map"></div>
 </div>
 <div id="sponsorBanner" style="position:fixed; bottom:0; left:0; right:0; background:#1a1a1a; border-top:1px solid #333; padding:0.55rem 0.8rem; display:flex; align-items:center; justify-content:center; gap:0.7rem; z-index:1000; font-size:0.85rem;">
   <a id="sponsorLink" href="#" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.7rem;">
@@ -114,19 +110,19 @@ const sponsors = [
     logo: 'hilltop-logo.jpg',
     name: 'Hilltop Bar & Lounge',
     text: 'Weeknight drink specials 5pm-Close',
-    link: 'https://www.aa.org'   // replace with real URL
+    link: 'https://example.com/hilltop'   // replace with real URL
   },
   {
     logo: 'lodge-logo.jpg',
     name: 'The Lodge',
     text: 'Sunday gameday drink specials',
-    link: 'https://www.aa.org'     // replace with real URL
+    link: 'https://example.com/lodge'     // replace with real URL
   },
   {
     logo: 'daves-logo.jpg',
     name: "Dave's Shop",
     text: 'Friday nights with Booger',
-    link: 'https://www.aa.org'     // replace with real URL
+    link: 'https://example.com/daves'     // replace with real URL
   }
 ];
 
