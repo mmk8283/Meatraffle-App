@@ -12,7 +12,7 @@
   header { background: #1a1a1a; padding: 0.6rem 1rem; border-bottom: 3px solid #c00; }
   header h1 { margin: 0; font-size: 1.1rem; }
   #app { display: flex; flex-direction: column; height: calc(100vh - 48px); }
-  #map { flex: 1; min-height: 40vh; }
+  #map { flex: 1; min-height: 40vh; position: relative; }
   #listPanel { background: #1a1a1a; border-top: 1px solid #333; max-height: 55vh; overflow-y: auto; padding: 0.6rem; }
   .filter-chips { display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.5rem; }
   .chip { background: #2a2a2a; border: 1px solid #444; color: #ddd; padding: 0.4rem 0.7rem; border-radius: 20px; font-size: 0.85rem; white-space: nowrap; cursor: pointer; }
@@ -24,6 +24,8 @@
   .event-info .city { color: #aaa; font-size: 0.8rem; }
   .event-time { text-align: right; font-size: 0.85rem; }
   .event-time .day { color: #c00; font-weight: 600; }
+  #sponsorBanner { position: fixed; bottom: 0; left: 0; right: 0; background: #1a1a1a; border-top: 1px solid #333; padding: 0.45rem 0.8rem; display: flex; align-items: center; justify-content: center; gap: 0.6rem; z-index: 1000; font-size: 0.8rem; }
+  #locateBtn { position: absolute; top: 10px; right: 10px; z-index: 1000; background: #2a2a2a; border: 1px solid #444; color: #fff; width: 36px; height: 36px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -31,7 +33,9 @@
   <h1>🥩 MN Meat Raffle & Horse Race Finder</h1>
 </header>
 <div id="app">
-  <div id="map"></div>
+  <div id="map">
+    <button id="locateBtn">📍</button>
+  </div>
   <div id="listPanel">
     <div class="filter-chips">
       <button class="chip" id="todayChip">Today</button>
@@ -80,6 +84,7 @@ function render() {
 
   events.forEach((ev, i) => {
     if (!bounds.contains([ev.lat, ev.lng])) return;
+
     const matchType = typeFilter === 'all' || ev.type === typeFilter || (ev.type === 'both' && (typeFilter === 'meat' || typeFilter === 'horse'));
     let matchToday = true;
     if (todayOnly) {
@@ -142,6 +147,33 @@ document.getElementById('horseChip').onclick = () => {
 document.getElementById('addChip').onclick = () => {
   window.open('https://docs.google.com/forms/d/e/1FAIpQLSdlIAZuXlg6YbNqaTwgalHMUa2sfLKYasBO7dtynf2dUZz-vQ/viewform', '_blank');
 };
+
+document.getElementById('locateBtn').onclick = () => {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(pos => {
+      map.setView([pos.coords.latitude, pos.coords.longitude], 10);
+    });
+  }
+};
+
+const sponsors = [
+  { logo: 'hilltop-logo.jpg', name: 'Hilltop Bar & Lounge', text: 'Weeknight drink specials 5pm-Close', link: 'https://example.com/hilltop' },
+  { logo: 'lodge-logo.jpg', name: 'The Lodge', text: 'Sunday gameday drink specials', link: 'https://example.com/lodge' },
+  { logo: 'daves-logo.jpg', name: "Dave's Shop", text: 'Friday nights with Booger', link: 'https://example.com/daves' }
+];
+let sponsorIndex = 0;
+function rotateSponsor() {
+  const s = sponsors[sponsorIndex];
+  document.getElementById('sponsorLogo').src = s.logo;
+  document.getElementById('sponsorText').innerHTML = `<strong>${s.name}</strong> — ${s.text}`;
+  document.getElementById('sponsorLink').href = s.link;
+  sponsorIndex = (sponsorIndex + 1) % sponsors.length;
+}
+setInterval(rotateSponsor, 5000);
+rotateSponsor();
+
+map.on('moveend', render);
+map.on('zoomend', render);
 
 loadData();
 </script>
