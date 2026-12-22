@@ -70,7 +70,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 async function loadData() {
   try {
-    const res = await fetch('/Meatraffle-App/data.json?t=' + Date.now());
+    const res = await fetch('data.json?t=' + Date.now());
     events = await res.json();
     events = events.filter(ev => !ev.closed);
     render();
@@ -180,10 +180,6 @@ map.on('moveend', render);
 map.on('zoomend', render);
 
 loadData();
-
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
-}
 
 let deferredPrompt;
 window.addEventListener('beforeinstallprompt', (e) => {
