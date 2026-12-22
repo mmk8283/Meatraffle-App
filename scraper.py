@@ -79,6 +79,9 @@ def get_events():
                 if any(x in text for x in ["virtual racing", "horse", "racing", "pig race"]):
                     type_ = "both"
 
+                # Clean city of scraped junk
+                city = re.sub(r'Click for More.*', '', city, flags=re.I).strip()
+
                 key = f"{name}|{city}".lower()
                 if key in seen:
                     continue
@@ -227,7 +230,9 @@ if __name__ == "__main__":
     # Normalize keys more aggressively to catch near-duplicates
     def norm_key(e):
         name = re.sub(r'[^a-z0-9]', '', e.get('name','').lower())
-        city = re.sub(r'[^a-z0-9]', '', e.get('city','').lower())
+        city = e.get('city','').lower()
+        city = re.sub(r'click for more.*', '', city)
+        city = re.sub(r'[^a-z0-9]', '', city)
         return f"{name}|{city}"
 
     # Build merged list: existing first (so we keep user's edits), then only add scraped if not already present
@@ -245,9 +250,19 @@ if __name__ == "__main__":
             merged.append(e)
 
     # Only add scraped entries that aren't already in the list
+    from difflib import SequenceMatcher
     for e in scraped:
         key = norm_key(e)
-        if key not in seen and e.get("lat") and e.get("lng"):
+        n = re.sub(r'[^a-z0-9]', '', e.get('name','').lower())
+        c = re.sub(r'click for more.*', '', e.get('city','').lower())
+        c = re.sub(r'[^a-z0-9]', '', c)
+        is_dup = False
+        for existing_key in list(seen):
+            en, ec = existing_key.split('|', 1)
+            if ec == c and SequenceMatcher(None, n, en).ratio() > 0.75:
+                is_dup = True
+                break
+        if not is_dup and key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
             if key in closed_map:
                 e["closed"] = True
