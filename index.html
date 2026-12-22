@@ -155,7 +155,7 @@ document.getElementById('addChip').onclick = () => {
 document.getElementById('locateBtn').onclick = () => {
   if (navigator.geolocation) {
     navigator.geolocation.getCurrentPosition(pos => {
-      map.setView([pos.coords.latitude, pos.coords.longitude], 10);
+      map.setView([pos.coords.latitude, pos.coords.longitude], 13);
     });
   }
 };
