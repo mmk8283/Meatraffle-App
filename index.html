@@ -6,6 +6,8 @@
 <title>MN Meat Raffle & Horse Race Finder</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#8b0000">
 <style>
   * { box-sizing: border-box; }
   body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #111; color: #eee; }
@@ -48,7 +50,7 @@
     <div id="list"></div>
   </div>
 </div>
-<div id="Banner">
+<div id="sponsorBanner">
   <a id="sponsorLink" href="#" target="_blank" style="color:#eee; text-decoration:none; display:flex; align-items:center; gap:0.6rem;">
     <img id="sponsorLogo" src="hilltop-logo.jpg" alt="Sponsor" style="height:32px; border-radius:3px;">
     <span id="sponsorText"><strong>Hilltop Bar & Lounge</strong> — Weeknight drink specials 5pm-Close</span>
@@ -159,9 +161,9 @@ document.getElementById('locateBtn').onclick = () => {
 };
 
 const sponsors = [
-  { logo: 'hilltop-logo.jpg', name: 'Hilltop Bar & Lounge', text: 'Weeknight drink specials 5pm-Close', link: 'https://www.gamblersanonymous.org' },
-  { logo: 'lodge-logo.jpg', name: 'The Lodge', text: 'Sunday gameday drink specials', link: 'https://www.aa.org' },
-  { logo: 'daves-logo.jpg', name: "Dave's Shop", text: 'Friday nights with Booger', link: 'https://https://www.foodandwine.com/thmb/jaCfVFGM9nFNAhHEe5xzywYeIw0=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/the-california-raisins-fwx-c54f879e2bb548d6b38908d8e75f81b3.jpg' }
+  { logo: 'hilltop-logo.jpg', name: 'Hilltop Bar & Lounge', text: 'Weeknight drink specials 5pm-Close', link: 'https://example.com/hilltop' },
+  { logo: 'lodge-logo.jpg', name: 'The Lodge', text: 'Sunday gameday drink specials', link: 'https://example.com/lodge' },
+  { logo: 'daves-logo.jpg', name: "Dave's Shop", text: 'Friday nights with Booger', link: 'https://example.com/daves' }
 ];
 let sponsorIndex = 0;
 function rotateSponsor() {
