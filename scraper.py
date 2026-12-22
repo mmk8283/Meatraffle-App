@@ -224,27 +224,29 @@ if __name__ == "__main__":
     except:
         pass
 
-    # Map of closed flags by name+city
-    closed_map = {}
-    for e in existing:
-        key = f"{e.get('name','').lower()}|{e.get('city','').lower()}"
-        if e.get("closed"):
-            closed_map[key] = True
+    # Normalize keys more aggressively to catch near-duplicates
+    def norm_key(e):
+        name = re.sub(r'[^a-z0-9]', '', e.get('name','').lower())
+        city = re.sub(r'[^a-z0-9]', '', e.get('city','').lower())
+        return f"{name}|{city}"
 
     # Build merged list: existing first (so we keep user's edits), then only add scraped if not already present
     seen = set()
     merged = []
+    closed_map = {}
 
     # Start with all existing entries (preserves closed flags and manual edits)
     for e in existing:
-        key = f"{e.get('name','').lower().strip()}|{e.get('city','').lower().strip()}"
+        key = norm_key(e)
         if key and key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
+            if e.get("closed"):
+                closed_map[key] = True
             merged.append(e)
 
     # Only add scraped entries that aren't already in the list
     for e in scraped:
-        key = f"{e.get('name','').lower().strip()}|{e.get('city','').lower().strip()}"
+        key = norm_key(e)
         if key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
             if key in closed_map:
