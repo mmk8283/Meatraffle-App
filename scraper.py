@@ -247,6 +247,8 @@ if __name__ == "__main__":
         key = f"{e.get('name','').lower().strip()}|{e.get('city','').lower().strip()}"
         if key not in seen and e.get("lat") and e.get("lng"):
             seen.add(key)
+            if key in closed_map:
+                e["closed"] = True
             merged.append(e)
 
     with open("data.json", "w") as f:

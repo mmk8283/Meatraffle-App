@@ -72,7 +72,7 @@ async function loadData() {
   try {
     const res = await fetch('data.json');
     events = await res.json();
-    events = events.filter(ev => !ev.closed);
+    events = events.filter(ev => !ev.closed && ev.closed !== "true");
     render();
   } catch (e) {
     document.getElementById('list').innerHTML = '<div style="padding:1rem;">Could not load data</div>';
@@ -180,6 +180,10 @@ map.on('moveend', render);
 map.on('zoomend', render);
 
 loadData();
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
 
 let deferredPrompt;
 window.addEventListener('beforeinstallprompt', (e) => {
