@@ -70,12 +70,12 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 async function loadData() {
   try {
-    const res = await fetch('/Meatraffle-App/data.json');
+    const res = await fetch('/Meatraffle-App/data.json?t=' + Date.now());
     events = await res.json();
     events = events.filter(ev => !ev.closed);
     render();
   } catch (e) {
-    document.getElementById('list').innerHTML = '<div style="padding:1rem;">Could not load data</div>';
+    document.getElementById('list').innerHTML = '<div style="padding:1rem;color:#f66;">Could not load data: ' + e.message + '</div>';
   }
 }
 
