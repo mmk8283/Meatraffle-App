@@ -6,8 +6,6 @@
 <title>MN Meat Raffle & Horse Race Finder</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#8b0000">
 <style>
   * { box-sizing: border-box; }
   body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #111; color: #eee; }
@@ -25,10 +23,9 @@
   .event-info .name { font-weight: 600; font-size: 0.95rem; }
   .event-info .city { color: #aaa; font-size: 0.8rem; }
   .event-time { text-align: right; font-size: 0.85rem; }
-  .event-time .day { color: #a33; font-weight: 600; }
+  .event-time .day { color: #c00; font-weight: 600; }
   #sponsorBanner { position: fixed; bottom: 0; left: 0; right: 0; background: #1a1a1a; border-top: 1px solid #333; padding: 0.45rem 0.8rem; display: flex; align-items: center; justify-content: center; gap: 0.6rem; z-index: 1000; font-size: 0.8rem; }
   #locateBtn { position: absolute; top: 10px; right: 10px; z-index: 1000; background: #2a2a2a; border: 1px solid #444; color: #fff; width: 36px; height: 36px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; }
-  #installBtn { position: absolute; bottom: 12px; left: 10px; z-index: 1000; background: rgba(200,0,0,0.8); border: none; color: #fff; padding: 0.25rem 0.5rem; border-radius: 14px; font-size: 0.68rem; cursor: pointer; display: block; }
 </style>
 </head>
 <body>
@@ -37,7 +34,6 @@
 </header>
 <div id="app">
   <div id="map">
-    <button id="installBtn">Install App</button>
     <button id="locateBtn">⊕</button>
   </div>
   <div id="listPanel">
@@ -45,7 +41,7 @@
       <button class="chip" id="todayChip">Today</button>
       <button class="chip" id="meatChip">Meat Raffles</button>
       <button class="chip" id="horseChip">Horse Racing</button>
-      <button class="chip" id="raceChip">🐎 Race</button>
+      <button class="chip" id="addChip">Add New/Edit</button>
     </div>
     <div id="list"></div>
   </div>
@@ -70,12 +66,12 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 async function loadData() {
   try {
-    const res = await fetch('https://mmk8283.github.io/Meatraffle-App/data.json?t=' + Date.now());
+    const res = await fetch('data.json');
     events = await res.json();
     events = events.filter(ev => !ev.closed);
     render();
   } catch (e) {
-    document.getElementById('list').innerHTML = '<div style="padding:1rem;color:#f66;">Could not load data: ' + e.message + '</div>';
+    document.getElementById('list').innerHTML = '<div style="padding:1rem;">Could not load data</div>';
   }
 }
 
@@ -161,9 +157,9 @@ document.getElementById('locateBtn').onclick = () => {
 };
 
 const sponsors = [
-  { logo: 'hilltop-logo.jpg', name: 'Hilltop Bar & Lounge', text: 'Weeknight drink specials 5pm-Close', link: 'https://example.com/hilltop' },
-  { logo: 'lodge-logo.jpg', name: 'The Lodge', text: 'Sunday gameday drink specials', link: 'https://example.com/lodge' },
-  { logo: 'daves-logo.jpg', name: "Dave's Shop", text: 'Friday nights with Booger', link: 'https://example.com/daves' }
+  { logo: 'hilltop-logo.jpg', name: 'Hilltop Bar & Lounge', text: 'Weeknight drink specials 5pm-Close', link: 'https://www.gamblersanonymous.org' },
+  { logo: 'lodge-logo.jpg', name: 'The Lodge', text: 'Sunday gameday drink specials', link: 'https://www.aa.org' },
+  { logo: 'daves-logo.jpg', name: "Dave's Shop", text: 'Friday nights with Booger', link: 'https://www.foodandwine.com/thmb/jaCfVFGM9nFNAhHEe5xzywYeIw0=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/the-california-raisins-fwx-c54f879e2bb548d6b38908d8e75f81b3.jpg' }
 ];
 let sponsorIndex = 0;
 function rotateSponsor() {
@@ -180,31 +176,6 @@ map.on('moveend', render);
 map.on('zoomend', render);
 
 loadData();
-
-let deferredPrompt;
-window.addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  deferredPrompt = e;
-  if (!window.matchMedia('(display-mode: standalone)').matches) {
-    document.getElementById('installBtn').style.display = 'block';
-  }
-});
-document.getElementById('installBtn').onclick = async () => {
-  if (deferredPrompt) {
-    deferredPrompt.prompt();
-    await deferredPrompt.userChoice;
-    deferredPrompt = null;
-    document.getElementById('installBtn').style.display = 'none';
-  } else if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
-    alert('To install: tap the Share button, then "Add to Home Screen"');
-  } else {
-    alert('In Chrome: tap the menu (⋮) in the top right, then "Add to Home Screen" or "Install App"');
-  }
-};
-// Hide if already installed
-if (window.matchMedia('(display-mode: standalone)').matches) {
-  document.getElementById('installBtn').style.display = 'none';
-}
 </script>
 </body>
 </html>
