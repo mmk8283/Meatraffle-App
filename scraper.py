@@ -252,4 +252,4 @@ if __name__ == "__main__":
     with open("data.json", "w") as f:
         json.dump(merged, f, indent=2)
 
-    print(f"Wrote {len(merged)} events ({len(scraped)} scraped + {len(manual)} manual)")
+    print(f"Wrote {len(merged)} events")
